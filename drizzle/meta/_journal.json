@@ -1,0 +1,62 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798303758885,
+      "tag": "0000_marvelous_green_goblin",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798305528044,
+      "tag": "0001_drop_legacy_specializations",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1798305563160,
+      "tag": "0002_add_specialization_nodes",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1798306332842,
+      "tag": "0003_market_cache",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1798307358578,
+      "tag": "0004_hybrid_pricing",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1798313248083,
+      "tag": "0005_rate_limits_and_price_index",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1798318689381,
+      "tag": "0006_calculator_selections",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1798322593947,
+      "tag": "0007_user_onboarding",
+      "breakpoints": true
+    }
+  ]
+}

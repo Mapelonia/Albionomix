@@ -1,0 +1,12 @@
+{
+  "source": {
+    "repo": "ao-data/ao-bin-dumps",
+    "file": "gamedata.json"
+  },
+  "itemValueToNutrition": 0.1125,
+  "focusProductionBonus": 0.59,
+  "focusCostReductionConstant": 1.00695555005672,
+  "freeCraftingMaxTier": 2,
+  "marketSetupFee": 0.025,
+  "marketTransactionTax": 0.08
+}

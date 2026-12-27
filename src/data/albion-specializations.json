@@ -1,0 +1,10101 @@
+{
+ "source": {
+  "repo": "ao-data/ao-bin-dumps",
+  "commit": "d277a5cf8a76535f1dccadbf35b36350ae2665aa",
+  "files": [
+   "achievements.json",
+   "items.json",
+   "localization.json"
+  ]
+ },
+ "nodes": [
+  {
+   "id": "CRAFT_CLOTH_ARMORS",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "armor",
+   "parentId": null,
+   "name": "Cloth Robe Crafter",
+   "title": "Cloth Robe Crafter",
+   "iconItem": "T2_ARMOR_CLOTH_SET1",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_HEADS",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "armor",
+   "parentId": null,
+   "name": "Cloth Cowl Crafter",
+   "title": "Cloth Cowl Crafter",
+   "iconItem": "T2_HEAD_CLOTH_SET1",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_SHOES",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "armor",
+   "parentId": null,
+   "name": "Cloth Sandals Crafter",
+   "title": "Cloth Sandals Crafter",
+   "iconItem": "T2_SHOES_CLOTH_SET1",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_ARMORS",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "armor",
+   "parentId": null,
+   "name": "Leather Jacket Crafter",
+   "title": "Leather Jacket Crafter",
+   "iconItem": "T1_ARMOR_LEATHER_SET1",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_HEADS",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "armor",
+   "parentId": null,
+   "name": "Leather Hood Crafter",
+   "title": "Leather Hood Crafter",
+   "iconItem": "T1_HEAD_LEATHER_SET1",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_SHOES",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "armor",
+   "parentId": null,
+   "name": "Leather Shoes Crafter",
+   "title": "Leather Shoes Crafter",
+   "iconItem": "T1_SHOES_LEATHER_SET1",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_ARMORS",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "armor",
+   "parentId": null,
+   "name": "Plate Armor Crafter",
+   "title": "Plate Armor Crafter",
+   "iconItem": "T2_ARMOR_PLATE_SET1",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_HEADS",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "armor",
+   "parentId": null,
+   "name": "Plate Helmet Crafter",
+   "title": "Plate Helmet Crafter",
+   "iconItem": "T2_HEAD_PLATE_SET1",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_SHOES",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "armor",
+   "parentId": null,
+   "name": "Plate Boots Crafter",
+   "title": "Plate Boots Crafter",
+   "iconItem": "T2_SHOES_PLATE_SET1",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_ARMORS_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_ARMORS",
+   "name": "Robe of Purity",
+   "title": "Robe of Purity Crafting Specialist",
+   "iconItem": "T8_ARMOR_CLOTH_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_ARMORS_FEY",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_ARMORS",
+   "name": "Feyscale Robe",
+   "title": "Feyscale Robe Crafting Specialist",
+   "iconItem": "T8_ARMOR_CLOTH_FEY",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_ARMORS_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_ARMORS",
+   "name": "Fiend Robe",
+   "title": "Fiend Robe Crafting Specialist",
+   "iconItem": "T8_ARMOR_CLOTH_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_ARMORS_KEEPER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_ARMORS",
+   "name": "Druid Robe",
+   "title": "Druid Robe Crafting Specialist",
+   "iconItem": "T8_ARMOR_CLOTH_KEEPER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_ARMORS_MORGANA",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_ARMORS",
+   "name": "Cultist Robe",
+   "title": "Cultist Robe Crafting Specialist",
+   "iconItem": "T8_ARMOR_CLOTH_MORGANA",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_ARMORS_SET1",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_ARMORS",
+   "name": "Scholar Robe",
+   "title": "Scholar Robe Crafting Specialist",
+   "iconItem": "T2_ARMOR_CLOTH_SET1",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_ARMORS_SET2",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_ARMORS",
+   "name": "Cleric Robe",
+   "title": "Cleric Robe Crafting Specialist",
+   "iconItem": "T4_ARMOR_CLOTH_SET2",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_ARMORS_SET3",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_ARMORS",
+   "name": "Mage Robe",
+   "title": "Mage Robe Crafting Specialist",
+   "iconItem": "T4_ARMOR_CLOTH_SET3",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_HEADS_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_HEADS",
+   "name": "Cowl of Purity",
+   "title": "Cowl of Purity Crafting Specialist",
+   "iconItem": "T8_HEAD_CLOTH_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_HEADS_FEY",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_HEADS",
+   "name": "Feyscale Hat",
+   "title": "Feyscale Hat Crafting Specialist",
+   "iconItem": "T8_HEAD_CLOTH_FEY",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_HEADS_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_HEADS",
+   "name": "Fiend Cowl",
+   "title": "Fiend Cowl Crafting Specialist",
+   "iconItem": "T8_HEAD_CLOTH_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_HEADS_KEEPER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_HEADS",
+   "name": "Druid Cowl",
+   "title": "Druid Cowl Crafting Specialist",
+   "iconItem": "T8_HEAD_CLOTH_KEEPER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_HEADS_MORGANA",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_HEADS",
+   "name": "Cultist Cowl",
+   "title": "Cultist Cowl Crafting Specialist",
+   "iconItem": "T8_HEAD_CLOTH_MORGANA",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_HEADS_SET1",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_HEADS",
+   "name": "Scholar Cowl",
+   "title": "Scholar Cowl Crafting Specialist",
+   "iconItem": "T2_HEAD_CLOTH_SET1",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_HEADS_SET2",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_HEADS",
+   "name": "Cleric Cowl",
+   "title": "Cleric Cowl Crafting Specialist",
+   "iconItem": "T4_HEAD_CLOTH_SET2",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_HEADS_SET3",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_HEADS",
+   "name": "Mage Cowl",
+   "title": "Mage Cowl Crafting Specialist",
+   "iconItem": "T4_HEAD_CLOTH_SET3",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_SHOES_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_SHOES",
+   "name": "Sandals of Purity",
+   "title": "Sandals of Purity Crafting Specialist",
+   "iconItem": "T8_SHOES_CLOTH_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_SHOES_FEY",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_SHOES",
+   "name": "Feyscale Sandals",
+   "title": "Feyscale Sandals Crafting Specialist",
+   "iconItem": "T8_SHOES_CLOTH_FEY",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_SHOES_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_SHOES",
+   "name": "Fiend Sandals",
+   "title": "Fiend Sandals Crafting Specialist",
+   "iconItem": "T8_SHOES_CLOTH_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_SHOES_KEEPER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_SHOES",
+   "name": "Druid Sandals",
+   "title": "Druid Sandals Crafting Specialist",
+   "iconItem": "T8_SHOES_CLOTH_KEEPER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_SHOES_MORGANA",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_SHOES",
+   "name": "Cultist Sandals",
+   "title": "Cultist Sandals Crafting Specialist",
+   "iconItem": "T8_SHOES_CLOTH_MORGANA",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_SHOES_SET1",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_SHOES",
+   "name": "Scholar Sandals",
+   "title": "Scholar Sandals Crafting Specialist",
+   "iconItem": "T2_SHOES_CLOTH_SET1",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_SHOES_SET2",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_SHOES",
+   "name": "Cleric Sandals",
+   "title": "Cleric Sandals Crafting Specialist",
+   "iconItem": "T4_SHOES_CLOTH_SET2",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CLOTH_SHOES_SET3",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_CLOTH_SHOES",
+   "name": "Mage Sandals",
+   "title": "Mage Sandals Crafting Specialist",
+   "iconItem": "T4_SHOES_CLOTH_SET3",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_ARMORS_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_ARMORS",
+   "name": "Jacket of Tenacity",
+   "title": "Jacket of Tenacity Crafting Specialist",
+   "iconItem": "T8_ARMOR_LEATHER_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.125,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_ARMORS_DRAGON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_ARMORS",
+   "name": "Dragonslayer Jacket",
+   "title": "Dragonslayer Jacket Crafting Specialist",
+   "iconItem": "T8_ARMOR_LEATHER_DRAGON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.125,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_ARMORS_FEY",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_ARMORS",
+   "name": "Mistwalker Jacket",
+   "title": "Mistwalker Jacket Crafting Specialist",
+   "iconItem": "T8_ARMOR_LEATHER_FEY",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.125,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_ARMORS_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_ARMORS",
+   "name": "Hellion Jacket",
+   "title": "Hellion Jacket Crafting Specialist",
+   "iconItem": "T8_ARMOR_LEATHER_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.125,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_ARMORS_MORGANA",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_ARMORS",
+   "name": "Stalker Jacket",
+   "title": "Stalker Jacket Crafting Specialist",
+   "iconItem": "T8_ARMOR_LEATHER_MORGANA",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.125,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_ARMORS_SET1",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_ARMORS",
+   "name": "Mercenary Jacket",
+   "title": "Mercenary Jacket Crafting Specialist",
+   "iconItem": "T1_ARMOR_LEATHER_SET1",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_ARMORS_SET2",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_ARMORS",
+   "name": "Hunter Jacket",
+   "title": "Hunter Jacket Crafting Specialist",
+   "iconItem": "T4_ARMOR_LEATHER_SET2",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_ARMORS_SET3",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_ARMORS",
+   "name": "Assassin Jacket",
+   "title": "Assassin Jacket Crafting Specialist",
+   "iconItem": "T4_ARMOR_LEATHER_SET3",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_ARMORS_UNDEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_ARMORS",
+   "name": "Specter Jacket",
+   "title": "Specter Jacket Crafting Specialist",
+   "iconItem": "T8_ARMOR_LEATHER_UNDEAD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.125,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_HEADS_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_HEADS",
+   "name": "Hood of Tenacity",
+   "title": "Hood of Tenacity Crafting Specialist",
+   "iconItem": "T8_HEAD_LEATHER_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.125,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_HEADS_DRAGON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_HEADS",
+   "name": "Dragonslayer Hood",
+   "title": "Dragonslayer Hood Crafting Specialist",
+   "iconItem": "T8_HEAD_LEATHER_DRAGON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.125,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_HEADS_FEY",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_HEADS",
+   "name": "Mistwalker Hood",
+   "title": "Mistwalker Hood Crafting Specialist",
+   "iconItem": "T8_HEAD_LEATHER_FEY",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.125,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_HEADS_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_HEADS",
+   "name": "Hellion Hood",
+   "title": "Hellion Hood Crafting Specialist",
+   "iconItem": "T8_HEAD_LEATHER_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.125,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_HEADS_MORGANA",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_HEADS",
+   "name": "Stalker Hood",
+   "title": "Stalker Hood Crafting Specialist",
+   "iconItem": "T8_HEAD_LEATHER_MORGANA",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.125,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_HEADS_SET1",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_HEADS",
+   "name": "Mercenary Hood",
+   "title": "Mercenary Hood Crafting Specialist",
+   "iconItem": "T1_HEAD_LEATHER_SET1",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_HEADS_SET2",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_HEADS",
+   "name": "Hunter Hood",
+   "title": "Hunter Hood Crafting Specialist",
+   "iconItem": "T4_HEAD_LEATHER_SET2",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_HEADS_SET3",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_HEADS",
+   "name": "Assassin Hood",
+   "title": "Assassin Hood Crafting Specialist",
+   "iconItem": "T4_HEAD_LEATHER_SET3",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_HEADS_UNDEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_HEADS",
+   "name": "Specter Hood",
+   "title": "Specter Hood Crafting Specialist",
+   "iconItem": "T8_HEAD_LEATHER_UNDEAD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.125,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_SHOES_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_SHOES",
+   "name": "Shoes of Tenacity",
+   "title": "Shoes of Tenacity Crafting Specialist",
+   "iconItem": "T8_SHOES_LEATHER_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.125,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_SHOES_DRAGON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_SHOES",
+   "name": "Dragonslayer Shoes",
+   "title": "Dragonslayer Shoes Crafting Specialist",
+   "iconItem": "T8_SHOES_LEATHER_DRAGON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.125,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_SHOES_FEY",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_SHOES",
+   "name": "Mistwalker Shoes",
+   "title": "Mistwalker Shoes Crafting Specialist",
+   "iconItem": "T8_SHOES_LEATHER_FEY",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.125,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_SHOES_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_SHOES",
+   "name": "Hellion Shoes",
+   "title": "Hellion Shoes Crafting Specialist",
+   "iconItem": "T8_SHOES_LEATHER_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.125,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_SHOES_MORGANA",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_SHOES",
+   "name": "Stalker Shoes",
+   "title": "Stalker Shoes Crafting Specialist",
+   "iconItem": "T8_SHOES_LEATHER_MORGANA",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.125,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_SHOES_SET1",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_SHOES",
+   "name": "Mercenary Shoes",
+   "title": "Mercenary Shoes Crafting Specialist",
+   "iconItem": "T1_SHOES_LEATHER_SET1",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_SHOES_SET2",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_SHOES",
+   "name": "Hunter Shoes",
+   "title": "Hunter Shoes Crafting Specialist",
+   "iconItem": "T4_SHOES_LEATHER_SET2",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_SHOES_SET3",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_SHOES",
+   "name": "Assassin Shoes",
+   "title": "Assassin Shoes Crafting Specialist",
+   "iconItem": "T4_SHOES_LEATHER_SET3",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_LEATHER_SHOES_UNDEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_LEATHER_SHOES",
+   "name": "Specter Shoes",
+   "title": "Specter Shoes Crafting Specialist",
+   "iconItem": "T8_SHOES_LEATHER_UNDEAD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.125,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_ARMORS_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_ARMORS",
+   "name": "Armor of Valor",
+   "title": "Armor of Valor Crafting Specialist",
+   "iconItem": "T8_ARMOR_PLATE_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_ARMORS_FEY",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_ARMORS",
+   "name": "Duskweaver Armor",
+   "title": "Duskweaver Armor Crafting Specialist",
+   "iconItem": "T8_ARMOR_PLATE_FEY",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_ARMORS_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_ARMORS",
+   "name": "Demon Armor",
+   "title": "Demon Armor Crafting Specialist",
+   "iconItem": "T8_ARMOR_PLATE_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_ARMORS_KEEPER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_ARMORS",
+   "name": "Judicator Armor",
+   "title": "Judicator Armor Crafting Specialist",
+   "iconItem": "T8_ARMOR_PLATE_KEEPER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_ARMORS_SET1",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_ARMORS",
+   "name": "Soldier Armor",
+   "title": "Soldier Armor Crafting Specialist",
+   "iconItem": "T2_ARMOR_PLATE_SET1",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_ARMORS_SET2",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_ARMORS",
+   "name": "Knight Armor",
+   "title": "Knight Armor Crafting Specialist",
+   "iconItem": "T4_ARMOR_PLATE_SET2",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_ARMORS_SET3",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_ARMORS",
+   "name": "Guardian Armor",
+   "title": "Guardian Armor Crafting Specialist",
+   "iconItem": "T4_ARMOR_PLATE_SET3",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_ARMORS_UNDEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_ARMORS",
+   "name": "Graveguard Armor",
+   "title": "Graveguard Armor Crafting Specialist",
+   "iconItem": "T8_ARMOR_PLATE_UNDEAD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_HEADS_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_HEADS",
+   "name": "Helmet of Valor",
+   "title": "Helmet of Valor Crafting Specialist",
+   "iconItem": "T8_HEAD_PLATE_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_HEADS_FEY",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_HEADS",
+   "name": "Duskweaver Helmet",
+   "title": "Duskweaver Helmet Crafting Specialist",
+   "iconItem": "T8_HEAD_PLATE_FEY",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_HEADS_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_HEADS",
+   "name": "Demon Helmet",
+   "title": "Demon Helmet Crafting Specialist",
+   "iconItem": "T8_HEAD_PLATE_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_HEADS_KEEPER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_HEADS",
+   "name": "Judicator Helmet",
+   "title": "Judicator Helmet Crafting Specialist",
+   "iconItem": "T8_HEAD_PLATE_KEEPER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_HEADS_SET1",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_HEADS",
+   "name": "Soldier Helmet",
+   "title": "Soldier Helmet Crafting Specialist",
+   "iconItem": "T2_HEAD_PLATE_SET1",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_HEADS_SET2",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_HEADS",
+   "name": "Knight Helmet",
+   "title": "Knight Helmet Crafting Specialist",
+   "iconItem": "T4_HEAD_PLATE_SET2",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_HEADS_SET3",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_HEADS",
+   "name": "Guardian Helmet",
+   "title": "Guardian Helmet Crafting Specialist",
+   "iconItem": "T4_HEAD_PLATE_SET3",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_HEADS_UNDEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_HEADS",
+   "name": "Graveguard Helmet",
+   "title": "Graveguard Helmet Crafting Specialist",
+   "iconItem": "T8_HEAD_PLATE_UNDEAD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_SHOES_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_SHOES",
+   "name": "Boots of Valor",
+   "title": "Boots of Valor Crafting Specialist",
+   "iconItem": "T8_SHOES_PLATE_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_SHOES_FEY",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_SHOES",
+   "name": "Duskweaver Boots",
+   "title": "Duskweaver Boots Crafting Specialist",
+   "iconItem": "T8_SHOES_PLATE_FEY",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_SHOES_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_SHOES",
+   "name": "Demon Boots",
+   "title": "Demon Boots Crafting Specialist",
+   "iconItem": "T8_SHOES_PLATE_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_SHOES_KEEPER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_SHOES",
+   "name": "Judicator Boots",
+   "title": "Judicator Boots Crafting Specialist",
+   "iconItem": "T8_SHOES_PLATE_KEEPER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_SHOES_SET1",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_SHOES",
+   "name": "Soldier Boots",
+   "title": "Soldier Boots Crafting Specialist",
+   "iconItem": "T2_SHOES_PLATE_SET1",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_SHOES_SET2",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_SHOES",
+   "name": "Knight Boots",
+   "title": "Knight Boots Crafting Specialist",
+   "iconItem": "T4_SHOES_PLATE_SET2",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_SHOES_SET3",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_SHOES",
+   "name": "Guardian Boots",
+   "title": "Guardian Boots Crafting Specialist",
+   "iconItem": "T4_SHOES_PLATE_SET3",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_PLATE_SHOES_UNDEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "armor",
+   "parentId": "CRAFT_PLATE_SHOES",
+   "name": "Graveguard Boots",
+   "title": "Graveguard Boots Crafting Specialist",
+   "iconItem": "T8_SHOES_PLATE_UNDEAD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_BAG",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "bags",
+   "parentId": null,
+   "name": "Bag Tailor",
+   "title": "Bag Tailor",
+   "iconItem": "T8_BAG",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_BAG_BAG",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "bags",
+   "parentId": "CRAFT_BAG",
+   "name": "Bag",
+   "title": "Bag Tailoring Specialist",
+   "iconItem": "T8_BAG",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 3.1,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_BAG_INSIGHT",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "bags",
+   "parentId": "CRAFT_BAG",
+   "name": "Satchel of Insight",
+   "title": "Satchel of Insight Tailoring Specialist",
+   "iconItem": "T8_BAG_INSIGHT",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 3.1,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CAPE",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "capes",
+   "parentId": null,
+   "name": "Cape Tailor",
+   "title": "Cape Tailor",
+   "iconItem": "T8_CAPE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CAPE_CAPE",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "capes",
+   "parentId": "CRAFT_CAPE",
+   "name": "Cape",
+   "title": "Cape Tailoring Specialist",
+   "iconItem": "T8_CAPE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 3.4,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_AXE",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "gathering",
+   "parentId": null,
+   "name": "Lumberjack Crafter",
+   "title": "Lumberjack Crafter",
+   "iconItem": "T1_2H_TOOL_AXE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.6,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "other",
+     "patterns": [
+      "T?_2H_TOOL_AXE*",
+      "T?_BACKPACK_GATHERER_WOOD"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_FISHINGROD",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "gathering",
+   "parentId": null,
+   "name": "Fisherman Crafter",
+   "title": "Fisherman Crafter",
+   "iconItem": "T3_2H_TOOL_FISHINGROD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.6,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "other",
+     "patterns": [
+      "T?_2H_TOOL_FISHINGROD*",
+      "T?_BACKPACK_GATHERER_FISH"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_HAMMER",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "gathering",
+   "parentId": null,
+   "name": "Quarrier Crafter",
+   "title": "Quarrier Crafter",
+   "iconItem": "T1_2H_TOOL_HAMMER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.6,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "other",
+     "patterns": [
+      "T?_2H_TOOL_HAMMER*",
+      "T?_BACKPACK_GATHERER_ROCK"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_KNIFE",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "gathering",
+   "parentId": null,
+   "name": "Skinner Crafter",
+   "title": "Skinner Crafter",
+   "iconItem": "T1_2H_TOOL_KNIFE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.6,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "other",
+     "patterns": [
+      "T?_2H_TOOL_KNIFE*",
+      "T?_BACKPACK_GATHERER_HIDE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_PICK",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "gathering",
+   "parentId": null,
+   "name": "Miner Crafter",
+   "title": "Miner Crafter",
+   "iconItem": "T1_2H_TOOL_PICK",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.6,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "other",
+     "patterns": [
+      "T?_2H_TOOL_PICK*",
+      "T?_BACKPACK_GATHERER_ORE"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_SICKLE",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "gathering",
+   "parentId": null,
+   "name": "Harvester Crafter",
+   "title": "Harvester Crafter",
+   "iconItem": "T1_2H_TOOL_SICKLE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.6,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "other",
+     "patterns": [
+      "T?_2H_TOOL_SICKLE*",
+      "T?_BACKPACK_GATHERER_FIBER"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_AXE_ARMOR",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "gathering",
+   "parentId": "CRAFT_TOOL_AXE",
+   "name": "Lumberjack Garb",
+   "title": "Lumberjack Garb Crafter",
+   "iconItem": "T8_ARMOR_GATHERER_WOOD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_AXE_HEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "gathering",
+   "parentId": "CRAFT_TOOL_AXE",
+   "name": "Lumberjack Cap",
+   "title": "Lumberjack Cap Crafter",
+   "iconItem": "T8_HEAD_GATHERER_WOOD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_AXE_SHOES",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "gathering",
+   "parentId": "CRAFT_TOOL_AXE",
+   "name": "Lumberjack Workboots",
+   "title": "Lumberjack Workboots Crafter",
+   "iconItem": "T8_SHOES_GATHERER_WOOD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_FISHINGROD_ARMOR",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "gathering",
+   "parentId": "CRAFT_TOOL_FISHINGROD",
+   "name": "Fisherman Garb",
+   "title": "Fishing Garb Crafter",
+   "iconItem": "T4_ARMOR_GATHERER_FISH",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_FISHINGROD_HEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "gathering",
+   "parentId": "CRAFT_TOOL_FISHINGROD",
+   "name": "Fisherman Cap",
+   "title": "Fishing Cap Crafter",
+   "iconItem": "T4_HEAD_GATHERER_FISH",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_FISHINGROD_SHOES",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "gathering",
+   "parentId": "CRAFT_TOOL_FISHINGROD",
+   "name": "Fisherman Workboots",
+   "title": "Fishing Workboots Crafter",
+   "iconItem": "T8_SHOES_GATHERER_FISH",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_HAMMER_ARMOR",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "gathering",
+   "parentId": "CRAFT_TOOL_HAMMER",
+   "name": "Quarrier Garb",
+   "title": "Quarrier Garb Crafter",
+   "iconItem": "T8_ARMOR_GATHERER_ROCK",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_HAMMER_HEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "gathering",
+   "parentId": "CRAFT_TOOL_HAMMER",
+   "name": "Quarrier Cap",
+   "title": "Quarrier Cap Crafter",
+   "iconItem": "T8_HEAD_GATHERER_ROCK",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_HAMMER_SHOES",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "gathering",
+   "parentId": "CRAFT_TOOL_HAMMER",
+   "name": "Quarrier Workboots",
+   "title": "Quarrier Workboots Crafter",
+   "iconItem": "T8_SHOES_GATHERER_ROCK",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_KNIFE_ARMOR",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "gathering",
+   "parentId": "CRAFT_TOOL_KNIFE",
+   "name": "Skinner Garb",
+   "title": "Skinner Garb Crafter",
+   "iconItem": "T8_ARMOR_GATHERER_HIDE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_KNIFE_HEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "gathering",
+   "parentId": "CRAFT_TOOL_KNIFE",
+   "name": "Skinner Cap",
+   "title": "Skinner Cap Crafter",
+   "iconItem": "T8_HEAD_GATHERER_HIDE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_KNIFE_SHOES",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "gathering",
+   "parentId": "CRAFT_TOOL_KNIFE",
+   "name": "Skinner Workboots",
+   "title": "Skinner Workboots Crafter",
+   "iconItem": "T8_SHOES_GATHERER_HIDE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_PICK_ARMOR",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "gathering",
+   "parentId": "CRAFT_TOOL_PICK",
+   "name": "Miner Garb",
+   "title": "Miner Garb Crafter",
+   "iconItem": "T8_ARMOR_GATHERER_ORE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_PICK_HEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "gathering",
+   "parentId": "CRAFT_TOOL_PICK",
+   "name": "Miner Cap",
+   "title": "Miner Cap Crafter",
+   "iconItem": "T8_HEAD_GATHERER_ORE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_PICK_SHOES",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "gathering",
+   "parentId": "CRAFT_TOOL_PICK",
+   "name": "Miner Workboots",
+   "title": "Miner Workboots Crafter",
+   "iconItem": "T8_SHOES_GATHERER_ORE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_SICKLE_ARMOR",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "gathering",
+   "parentId": "CRAFT_TOOL_SICKLE",
+   "name": "Harvester Garb",
+   "title": "Harvester Garb Crafter",
+   "iconItem": "T8_ARMOR_GATHERER_FIBER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_SICKLE_HEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "gathering",
+   "parentId": "CRAFT_TOOL_SICKLE",
+   "name": "Harvester Cap",
+   "title": "Harvester Cap Crafter",
+   "iconItem": "T8_HEAD_GATHERER_FIBER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_SICKLE_SHOES",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "gathering",
+   "parentId": "CRAFT_TOOL_SICKLE",
+   "name": "Harvester Workboots",
+   "title": "Harvester Workboots Crafter",
+   "iconItem": "T8_SHOES_GATHERER_FIBER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_BOOKS",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "offhand",
+   "parentId": null,
+   "name": "Tome Crafter",
+   "title": "Tome Crafter",
+   "iconItem": "T8_OFF_BOOK",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SHIELDS",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "offhand",
+   "parentId": null,
+   "name": "Shield Crafter",
+   "title": "Shield Crafter",
+   "iconItem": "T1_OFF_SHIELD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TORCHES",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "offhand",
+   "parentId": null,
+   "name": "Torch Crafter",
+   "title": "Torch Crafter",
+   "iconItem": "T8_OFF_TORCH",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_BOOKS_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "offhand",
+   "parentId": "CRAFT_BOOKS",
+   "name": "Celestial Censer",
+   "title": "Celestial Censer Crafting Specialist",
+   "iconItem": "T8_OFF_CENSER_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_BOOKS_BOOK",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "offhand",
+   "parentId": "CRAFT_BOOKS",
+   "name": "Tome of Spells",
+   "title": "Tome Crafting Specialist",
+   "iconItem": "T8_OFF_BOOK",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.9,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_BOOKS_CRYSTAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "offhand",
+   "parentId": "CRAFT_BOOKS",
+   "name": "Timelocked Grimoire",
+   "title": "Timelocked Grimoire Crafting Specialist",
+   "iconItem": "T8_OFF_TOME_CRYSTAL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.0215,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_BOOKS_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "offhand",
+   "parentId": "CRAFT_BOOKS",
+   "name": "Muisak",
+   "title": "Muisak Crafting Specialist",
+   "iconItem": "T8_OFF_DEMONSKULL_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_BOOKS_KEEPER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "offhand",
+   "parentId": "CRAFT_BOOKS",
+   "name": "Taproot",
+   "title": "Taproot Crafting Specialist",
+   "iconItem": "T8_OFF_TOTEM_KEEPER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_BOOKS_MORGANA",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "offhand",
+   "parentId": "CRAFT_BOOKS",
+   "name": "Eye of Secrets",
+   "title": "Eye of Secrets Crafting Specialist",
+   "iconItem": "T4_OFF_ORB_MORGANA",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SHIELDS_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "offhand",
+   "parentId": "CRAFT_SHIELDS",
+   "name": "Astral Aegis",
+   "title": "Astral Aegis Crafting Specialist",
+   "iconItem": "T8_OFF_SHIELD_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SHIELDS_CRYSTAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "offhand",
+   "parentId": "CRAFT_SHIELDS",
+   "name": "Unbreakable Ward",
+   "title": "Unbreakable Ward Crafting Specialist",
+   "iconItem": "T8_OFF_SHIELD_CRYSTAL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.0215,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SHIELDS_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "offhand",
+   "parentId": "CRAFT_SHIELDS",
+   "name": "Caitiff Shield",
+   "title": "Caitiff Shield Crafting Specialist",
+   "iconItem": "T8_OFF_SHIELD_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SHIELDS_MORGANA",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "offhand",
+   "parentId": "CRAFT_SHIELDS",
+   "name": "Facebreaker",
+   "title": "Facebreaker Crafting Specialist",
+   "iconItem": "T8_OFF_SPIKEDSHIELD_MORGANA",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SHIELDS_SHIELD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "offhand",
+   "parentId": "CRAFT_SHIELDS",
+   "name": "Shield",
+   "title": "Shield Crafting Specialist",
+   "iconItem": "T1_OFF_SHIELD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.9,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SHIELDS_UNDEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "offhand",
+   "parentId": "CRAFT_SHIELDS",
+   "name": "Sarcophagus",
+   "title": "Sarcophagus Crafting Specialist",
+   "iconItem": "T4_OFF_TOWERSHIELD_UNDEAD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TORCHES_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "offhand",
+   "parentId": "CRAFT_TORCHES",
+   "name": "Sacred Scepter",
+   "title": "Sacred Scepter Crafting Specialist",
+   "iconItem": "T8_OFF_TALISMAN_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TORCHES_CRYSTAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "offhand",
+   "parentId": "CRAFT_TORCHES",
+   "name": "Blueflame Torch",
+   "title": "Blueflame Torch Crafting Specialist",
+   "iconItem": "T8_OFF_TORCH_CRYSTAL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.0215,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TORCHES_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "offhand",
+   "parentId": "CRAFT_TORCHES",
+   "name": "Leering Cane",
+   "title": "Leering Cane Crafting Specialist",
+   "iconItem": "T8_OFF_JESTERCANE_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TORCHES_KEEPER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "offhand",
+   "parentId": "CRAFT_TORCHES",
+   "name": "Mistcaller",
+   "title": "Mistcaller Crafting Specialist",
+   "iconItem": "T8_OFF_HORN_KEEPER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TORCHES_TORCH",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "offhand",
+   "parentId": "CRAFT_TORCHES",
+   "name": "Torch",
+   "title": "Torch Crafting Specialist",
+   "iconItem": "T8_OFF_TORCH",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.9,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TORCHES_UNDEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "offhand",
+   "parentId": "CRAFT_TORCHES",
+   "name": "Cryptcandle",
+   "title": "Cryptcandle Crafting Specialist",
+   "iconItem": "T8_OFF_LAMP_UNDEAD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_ALCHEMIST",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "other",
+   "parentId": null,
+   "name": "Alchemist",
+   "title": "Alchemist",
+   "iconItem": "T2_POTION_HEAL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_COOK",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "other",
+   "parentId": null,
+   "name": "Chef",
+   "title": "Chef",
+   "iconItem": "T1_MEAL_SOUP",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_ALCHEMIST_ACID",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_ALCHEMIST",
+   "name": "Acid Brewer",
+   "title": "Acid Brewer",
+   "iconItem": "T7_POTION_ACID",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.1125,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_ALCHEMIST_ALCOHOL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_ALCHEMIST",
+   "name": "Bootlegger",
+   "title": "Bootlegger",
+   "iconItem": "T8_ALCOHOL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.225,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_ALCHEMIST_BERSERK",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_ALCHEMIST",
+   "name": "Berserk Brewer",
+   "title": "Berserk Brewer",
+   "iconItem": "T8_POTION_BERSERK",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.1125,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_ALCHEMIST_CLEANSE",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_ALCHEMIST",
+   "name": "Invisibility Brewer",
+   "title": "Invisibility Brewer",
+   "iconItem": "T8_POTION_CLEANSE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.225,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_ALCHEMIST_CLEANSE2",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_ALCHEMIST",
+   "name": "Cleansing Brewer",
+   "title": "Cleansing Brewer",
+   "iconItem": "T7_POTION_CLEANSE2",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.1125,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_ALCHEMIST_COOLDOWN",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_ALCHEMIST",
+   "name": "Poison Brewer",
+   "title": "Poison Brewer",
+   "iconItem": "T4_POTION_COOLDOWN",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.225,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_ALCHEMIST_ENERGY",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_ALCHEMIST",
+   "name": "Energy Brewer",
+   "title": "Energy Brewer",
+   "iconItem": "T2_POTION_ENERGY",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.225,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_ALCHEMIST_GATHER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_ALCHEMIST",
+   "name": "Gathering Brewer",
+   "title": "Gathering Brewer",
+   "iconItem": "T8_POTION_GATHER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.1125,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_ALCHEMIST_HEAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_ALCHEMIST",
+   "name": "Heal Brewer",
+   "title": "Heal Brewer",
+   "iconItem": "T2_POTION_HEAL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.225,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_ALCHEMIST_LAVA",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_ALCHEMIST",
+   "name": "Hellfire Brewer",
+   "title": "Hellfire Brewer",
+   "iconItem": "T8_POTION_LAVA",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.1125,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_ALCHEMIST_LIFEWARD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_ALCHEMIST",
+   "name": "Lifeward Brewer",
+   "title": "Lifeward Brewer",
+   "iconItem": "T8_POTION_LIFEWARD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.1125,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_ALCHEMIST_MOBRESET",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_ALCHEMIST",
+   "name": "Calming Brewer",
+   "title": "Calming Brewer",
+   "iconItem": "T7_POTION_MOB_RESET",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.1125,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_ALCHEMIST_REVIVE",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_ALCHEMIST",
+   "name": "Gigantify Brewer",
+   "title": "Gigantify Brewer",
+   "iconItem": "T3_POTION_REVIVE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.225,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_ALCHEMIST_SLOWFIELD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_ALCHEMIST",
+   "name": "Sticky Brewer",
+   "title": "Sticky Brewer",
+   "iconItem": "T3_POTION_SLOWFIELD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.225,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_ALCHEMIST_STONESKIN",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_ALCHEMIST",
+   "name": "Resistance Brewer",
+   "title": "Resistance Brewer",
+   "iconItem": "T3_POTION_STONESKIN",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.225,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_ALCHEMIST_TORNADO",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_ALCHEMIST",
+   "name": "Tornado Brewer",
+   "title": "Tornado Brewer",
+   "iconItem": "T8_POTION_TORNADO",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.1125,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_COOK_MEAT",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_COOK",
+   "name": "Butcher",
+   "title": "Butcher",
+   "iconItem": "T8_MEAT",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_COOK_OMELETTE",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_COOK",
+   "name": "Omelette Chef",
+   "title": "Omelette Chef",
+   "iconItem": "T3_MEAL_OMELETTE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_COOK_PIE",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_COOK",
+   "name": "Pie Chef",
+   "title": "Pie Chef",
+   "iconItem": "T3_MEAL_PIE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_COOK_PRODUCTS",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_COOK",
+   "name": "Ingredient Chef",
+   "title": "Ingredient Chef",
+   "iconItem": "T4_BREAD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_COOK_ROAST",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_COOK",
+   "name": "Roast Chef",
+   "title": "Roast Chef",
+   "iconItem": "T7_MEAL_ROAST",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_COOK_SALAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_COOK",
+   "name": "Salad Chef",
+   "title": "Salad Chef",
+   "iconItem": "T2_MEAL_SALAD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_COOK_SANDWICH",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_COOK",
+   "name": "Sandwich Chef",
+   "title": "Sandwich Chef",
+   "iconItem": "T8_MEAL_SANDWICH",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_COOK_SOUP",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_COOK",
+   "name": "Soup Chef",
+   "title": "Soup Chef",
+   "iconItem": "T1_MEAL_SOUP",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "FARM_COOK_STEW",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "other",
+   "parentId": "FARM_COOK",
+   "name": "Stew Chef",
+   "title": "Stew Chef",
+   "iconItem": "T8_MEAL_STEW",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 1,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_SIEGEHAMMER",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "tools",
+   "parentId": null,
+   "name": "Siege Equipment Crafter",
+   "title": "Siege Equipment Crafter",
+   "iconItem": "T8_SIEGE_BANNER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_TRACKING",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "tools",
+   "parentId": null,
+   "name": "Tracking Toolkit Crafter",
+   "title": "Tracking Toolkit Crafter",
+   "iconItem": "T8_2H_TOOL_TRACKING",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_SIEGEHAMMER_SIEGEBANNER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "tools",
+   "parentId": "CRAFT_TOOL_SIEGEHAMMER",
+   "name": "Siege Banner",
+   "title": "Siege Banner Crafting Specialist",
+   "iconItem": "T8_SIEGE_BANNER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 3.1,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_SIEGEHAMMER_SIEGEHAMMER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "tools",
+   "parentId": "CRAFT_TOOL_SIEGEHAMMER",
+   "name": "Siege Hammer Crafting Specialist",
+   "title": "Siege Hammer Crafting Specialist",
+   "iconItem": "T2_2H_TOOL_SIEGEHAMMER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 3.1,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_TOOL_TRACKING_TRACKING",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "tools",
+   "parentId": "CRAFT_TOOL_TRACKING",
+   "name": "Tracking Toolkit",
+   "title": "Tracking Toolkit Crafting Specialist",
+   "iconItem": "T8_2H_TOOL_TRACKING",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 3.4,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_ARCANESTAFFS",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "weapons",
+   "parentId": null,
+   "name": "Arcane Staff Crafter",
+   "title": "Arcane Staff Crafter",
+   "iconItem": "T8_MAIN_ARCANESTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_AXES",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "weapons",
+   "parentId": null,
+   "name": "Battleaxe Crafter",
+   "title": "Battleaxe Crafter",
+   "iconItem": "T8_MAIN_AXE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_BOWS",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "weapons",
+   "parentId": null,
+   "name": "Bow Crafter",
+   "title": "Bow Crafter",
+   "iconItem": "T8_2H_BOW",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CROSSBOWS",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "weapons",
+   "parentId": null,
+   "name": "Crossbow Crafter",
+   "title": "Crossbow Crafter",
+   "iconItem": "T8_2H_CROSSBOW",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CURSEDSTAFFS",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "weapons",
+   "parentId": null,
+   "name": "Cursed Staff Crafter",
+   "title": "Cursed Staff Crafter",
+   "iconItem": "T8_MAIN_CURSEDSTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_DAGGERS",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "weapons",
+   "parentId": null,
+   "name": "Dagger Crafter",
+   "title": "Dagger Crafter",
+   "iconItem": "T8_MAIN_DAGGER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_FIRESTAFFS",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "weapons",
+   "parentId": null,
+   "name": "Fire Staff Crafter",
+   "title": "Fire Staff Crafter",
+   "iconItem": "T8_MAIN_FIRESTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_FROSTSTAFFS",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "weapons",
+   "parentId": null,
+   "name": "Frost Staff Crafter",
+   "title": "Frost Staff Crafter",
+   "iconItem": "T8_MAIN_FROSTSTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_HAMMERS",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "weapons",
+   "parentId": null,
+   "name": "Hammer Crafter",
+   "title": "Hammer Crafter",
+   "iconItem": "T8_MAIN_HAMMER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_HOLYSTAFFS",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "weapons",
+   "parentId": null,
+   "name": "Holy Staff Crafter",
+   "title": "Holy Staff Crafter",
+   "iconItem": "T8_MAIN_HOLYSTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_KNUCKLES",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "weapons",
+   "parentId": null,
+   "name": "War Gloves Crafter",
+   "title": "War Gloves Crafter",
+   "iconItem": "T8_2H_KNUCKLES_SET1",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_MACES",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "weapons",
+   "parentId": null,
+   "name": "Mace Crafter",
+   "title": "Mace Crafter",
+   "iconItem": "T8_MAIN_MACE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_NATURESTAFFS",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "weapons",
+   "parentId": null,
+   "name": "Nature Staff Crafter",
+   "title": "Nature Staff Crafter",
+   "iconItem": "T8_MAIN_NATURESTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_QUARTERSTAFFS",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "weapons",
+   "parentId": null,
+   "name": "Quarterstaff Crafter",
+   "title": "Quarterstaff Crafter",
+   "iconItem": "T8_2H_QUARTERSTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SHAPESHIFTER",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "weapons",
+   "parentId": null,
+   "name": "Shapeshifter Crafter",
+   "title": "Shapeshifter Crafter",
+   "iconItem": "T8_2H_SHAPESHIFTER_SET1",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SPEARS",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "weapons",
+   "parentId": null,
+   "name": "Spear Crafter",
+   "title": "Spear Crafter",
+   "iconItem": "T8_MAIN_SPEAR",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SWORDS",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "weapons",
+   "parentId": null,
+   "name": "Sword Crafter",
+   "title": "Sword Crafter",
+   "iconItem": "T8_MAIN_SWORD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_ARCANESTAFFS_ARCANE",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_ARCANESTAFFS",
+   "name": "Arcane Staff",
+   "title": "Arcane Staff Crafting Specialist",
+   "iconItem": "T8_MAIN_ARCANESTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_ARCANESTAFFS_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_ARCANESTAFFS",
+   "name": "Evensong",
+   "title": "Evensong Crafting Specialist",
+   "iconItem": "T8_2H_ARCANE_RINGPAIR_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_ARCANESTAFFS_CRYSTAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_ARCANESTAFFS",
+   "name": "Astral Staff",
+   "title": "Astral Staff Crafting Specialist",
+   "iconItem": "T8_2H_ARCANESTAFF_CRYSTAL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.0215,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_ARCANESTAFFS_ENIGMATIC",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_ARCANESTAFFS",
+   "name": "Enigmatic Staff",
+   "title": "Enigmatic Staff Crafting Specialist",
+   "iconItem": "T8_2H_ENIGMATICSTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_ARCANESTAFFS_GREAT",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_ARCANESTAFFS",
+   "name": "Great Arcane Staff",
+   "title": "Great Arcane Staff Crafting Specialist",
+   "iconItem": "T8_2H_ARCANESTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_ARCANESTAFFS_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_ARCANESTAFFS",
+   "name": "Occult Staff",
+   "title": "Occult Staff Crafting Specialist",
+   "iconItem": "T8_2H_ARCANESTAFF_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_ARCANESTAFFS_MORGANA",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_ARCANESTAFFS",
+   "name": "Malevolent Locus",
+   "title": "Malevolent Locus Crafting Specialist",
+   "iconItem": "T8_2H_ENIGMATICORB_MORGANA",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_ARCANESTAFFS_UNDEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_ARCANESTAFFS",
+   "name": "Witchwork Staff",
+   "title": "Witchwork Staff Crafting Specialist",
+   "iconItem": "T8_MAIN_ARCANESTAFF_UNDEAD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_AXES_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_AXES",
+   "name": "Realmbreaker",
+   "title": "Realmbreaker Crafting Specialist",
+   "iconItem": "T8_2H_AXE_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_AXES_AXE",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_AXES",
+   "name": "Battleaxe",
+   "title": "Axe Crafting Specialist",
+   "iconItem": "T8_MAIN_AXE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_AXES_CRYSTAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_AXES",
+   "name": "Crystal Reaper",
+   "title": "Crystal Reaper Crafting Specialist",
+   "iconItem": "T8_2H_SCYTHE_CRYSTAL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.0215,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_AXES_GREAT",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_AXES",
+   "name": "Greataxe",
+   "title": "Greataxe Crafting Specialist",
+   "iconItem": "T8_2H_AXE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_AXES_HALBERD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_AXES",
+   "name": "Halberd",
+   "title": "Halberd Crafting Specialist",
+   "iconItem": "T8_2H_HALBERD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_AXES_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_AXES",
+   "name": "Infernal Scythe",
+   "title": "Infernal Scythe Crafting Specialist",
+   "iconItem": "T8_2H_SCYTHE_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_AXES_KEEPER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_AXES",
+   "name": "Bear Paws",
+   "title": "Bear Paws Crafting Specialist",
+   "iconItem": "T8_2H_DUALAXE_KEEPER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_AXES_MORGANA",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_AXES",
+   "name": "Carrioncaller",
+   "title": "Carrioncaller Crafting Specialist",
+   "iconItem": "T8_2H_HALBERD_MORGANA",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_BOWS_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_BOWS",
+   "name": "Mistpiercer",
+   "title": "Mistpiercer Crafting Specialist",
+   "iconItem": "T8_2H_BOW_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_BOWS_BOW",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_BOWS",
+   "name": "Bow",
+   "title": "Bow Crafting Specialist",
+   "iconItem": "T8_2H_BOW",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_BOWS_CRYSTAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_BOWS",
+   "name": "Skystrider Bow",
+   "title": "Skystrider Bow Crafting Specialist",
+   "iconItem": "T8_2H_BOW_CRYSTAL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.0215,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_BOWS_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_BOWS",
+   "name": "Wailing Bow",
+   "title": "Wailing Bow Crafting Specialist",
+   "iconItem": "T8_2H_BOW_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_BOWS_KEEPER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_BOWS",
+   "name": "Bow of Badon",
+   "title": "Bow of Badon Crafting Specialist",
+   "iconItem": "T8_2H_BOW_KEEPER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_BOWS_LONG",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_BOWS",
+   "name": "Longbow",
+   "title": "Longbow Crafting Specialist",
+   "iconItem": "T8_2H_LONGBOW",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_BOWS_UNDEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_BOWS",
+   "name": "Whispering Bow",
+   "title": "Whispering Bow Crafting Specialist",
+   "iconItem": "T8_2H_LONGBOW_UNDEAD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_BOWS_WAR",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_BOWS",
+   "name": "Warbow",
+   "title": "Warbow Crafting Specialist",
+   "iconItem": "T8_2H_WARBOW",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CROSSBOWS_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_CROSSBOWS",
+   "name": "Energy Shaper",
+   "title": "Energy Shaper Crafting Specialist",
+   "iconItem": "T8_2H_CROSSBOW_CANNON_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CROSSBOWS_CROSSBOW",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_CROSSBOWS",
+   "name": "Crossbow",
+   "title": "Crossbow Crafting Specialist",
+   "iconItem": "T8_2H_CROSSBOW",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CROSSBOWS_CRYSTAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_CROSSBOWS",
+   "name": "Arclight Blasters",
+   "title": "Arclight Blasters Crafting Specialist",
+   "iconItem": "T8_2H_DUALCROSSBOW_CRYSTAL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.0215,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CROSSBOWS_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_CROSSBOWS",
+   "name": "Boltcasters",
+   "title": "Boltcasters Crafting Specialist",
+   "iconItem": "T8_2H_DUALCROSSBOW_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CROSSBOWS_LARGE",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_CROSSBOWS",
+   "name": "Heavy Crossbow",
+   "title": "Heavy Crossbow Crafting Specialist",
+   "iconItem": "T8_2H_CROSSBOWLARGE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CROSSBOWS_MORGANA",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_CROSSBOWS",
+   "name": "Siegebow",
+   "title": "Siegebow Crafting Specialist",
+   "iconItem": "T8_2H_CROSSBOWLARGE_MORGANA",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CROSSBOWS_ONEHAND",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_CROSSBOWS",
+   "name": "Light Crossbow",
+   "title": "Light Crossbow Crafting Specialist",
+   "iconItem": "T8_MAIN_1HCROSSBOW",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CROSSBOWS_UNDEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_CROSSBOWS",
+   "name": "Weeping Repeater",
+   "title": "Weeping Repeater Crafting Specialist",
+   "iconItem": "T8_2H_REPEATINGCROSSBOW_UNDEAD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CURSEDSTAFFS_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_CURSEDSTAFFS",
+   "name": "Shadowcaller",
+   "title": "Shadowcaller Crafting Specialist",
+   "iconItem": "T8_MAIN_CURSEDSTAFF_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CURSEDSTAFFS_CRYSTAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_CURSEDSTAFFS",
+   "name": "Rotcaller Staff",
+   "title": "Rotcaller Staff Crafting Specialist",
+   "iconItem": "T8_MAIN_CURSEDSTAFF_CRYSTAL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.0215,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CURSEDSTAFFS_CURSED",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_CURSEDSTAFFS",
+   "name": "Cursed Staff",
+   "title": "Cursed Staff Crafting Specialist",
+   "iconItem": "T8_MAIN_CURSEDSTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CURSEDSTAFFS_DEMONIC",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_CURSEDSTAFFS",
+   "name": "Demonic Staff",
+   "title": "Demonic Staff Crafting Specialist",
+   "iconItem": "T8_2H_DEMONICSTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CURSEDSTAFFS_GREAT",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_CURSEDSTAFFS",
+   "name": "Great Cursed Staff",
+   "title": "Great Cursed Staff Crafting Specialist",
+   "iconItem": "T8_2H_CURSEDSTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CURSEDSTAFFS_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_CURSEDSTAFFS",
+   "name": "Cursed Skull",
+   "title": "Cursed Skull Crafting Specialist",
+   "iconItem": "T8_2H_SKULLORB_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CURSEDSTAFFS_MORGANA",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_CURSEDSTAFFS",
+   "name": "Damnation Staff",
+   "title": "Damnation Staff Crafting Specialist",
+   "iconItem": "T8_2H_CURSEDSTAFF_MORGANA",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_CURSEDSTAFFS_UNDEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_CURSEDSTAFFS",
+   "name": "Lifecurse Staff",
+   "title": "Lifecurse Staff Crafting Specialist",
+   "iconItem": "T8_MAIN_CURSEDSTAFF_UNDEAD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_DAGGERS_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_DAGGERS",
+   "name": "Bridled Fury",
+   "title": "Bridled Fury Crafting Specialist",
+   "iconItem": "T8_2H_DAGGER_KATAR_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_DAGGERS_CLAWS",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_DAGGERS",
+   "name": "Claws",
+   "title": "Claws Crafting Specialist",
+   "iconItem": "T8_2H_CLAWPAIR",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_DAGGERS_CRYSTAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_DAGGERS",
+   "name": "Twin Slayers",
+   "title": "Twin Slayers Crafting Specialist",
+   "iconItem": "T8_2H_DAGGERPAIR_CRYSTAL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.0215,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_DAGGERS_DAGGER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_DAGGERS",
+   "name": "Dagger",
+   "title": "Dagger Crafting Specialist",
+   "iconItem": "T8_MAIN_DAGGER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_DAGGERS_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_DAGGERS",
+   "name": "Demonfang",
+   "title": "Demonfang Crafting Specialist",
+   "iconItem": "T8_MAIN_DAGGER_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_DAGGERS_MORGANA",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_DAGGERS",
+   "name": "Bloodletter",
+   "title": "Bloodletter Crafting Specialist",
+   "iconItem": "T8_MAIN_RAPIER_MORGANA",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_DAGGERS_PAIR",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_DAGGERS",
+   "name": "Dagger Pair",
+   "title": "Dagger Pair Crafting Specialist",
+   "iconItem": "T8_2H_DAGGERPAIR",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_DAGGERS_UNDEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_DAGGERS",
+   "name": "Deathgivers",
+   "title": "Deathgivers Crafting Specialist",
+   "iconItem": "T8_2H_DUALSICKLE_UNDEAD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_FIRESTAFFS_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_FIRESTAFFS",
+   "name": "Dawnsong",
+   "title": "Dawnsong Crafting Specialist",
+   "iconItem": "T8_2H_FIRE_RINGPAIR_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_FIRESTAFFS_CRYSTAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_FIRESTAFFS",
+   "name": "Flamewalker Staff",
+   "title": "Flamewalker Staff Crafting Specialist",
+   "iconItem": "T8_MAIN_FIRESTAFF_CRYSTAL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.0215,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_FIRESTAFFS_FIRE",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_FIRESTAFFS",
+   "name": "Fire Staff",
+   "title": "Fire Staff Crafting Specialist",
+   "iconItem": "T8_MAIN_FIRESTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_FIRESTAFFS_GREAT",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_FIRESTAFFS",
+   "name": "Great Fire Staff",
+   "title": "Great Fire Staff Crafting Specialist",
+   "iconItem": "T8_2H_FIRESTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_FIRESTAFFS_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_FIRESTAFFS",
+   "name": "Brimstone Staff",
+   "title": "Brimstone Staff Crafting Specialist",
+   "iconItem": "T8_2H_FIRESTAFF_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_FIRESTAFFS_INFERNO",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_FIRESTAFFS",
+   "name": "Infernal Staff",
+   "title": "Infernal Staff Crafting Specialist",
+   "iconItem": "T8_2H_INFERNOSTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_FIRESTAFFS_KEEPER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_FIRESTAFFS",
+   "name": "Wildfire Staff",
+   "title": "Wildfire Staff Crafting Specialist",
+   "iconItem": "T8_MAIN_FIRESTAFF_KEEPER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_FIRESTAFFS_MORGANA",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_FIRESTAFFS",
+   "name": "Blazing Staff",
+   "title": "Blazing Staff Crafting Specialist",
+   "iconItem": "T8_2H_INFERNOSTAFF_MORGANA",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_FROSTSTAFFS_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_FROSTSTAFFS",
+   "name": "Chillhowl",
+   "title": "Chillhowl Crafting Specialist",
+   "iconItem": "T8_MAIN_FROSTSTAFF_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_FROSTSTAFFS_CRYSTAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_FROSTSTAFFS",
+   "name": "Arctic Staff",
+   "title": "Arctic Staff Crafting Specialist",
+   "iconItem": "T8_2H_FROSTSTAFF_CRYSTAL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.0215,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_FROSTSTAFFS_FROST",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_FROSTSTAFFS",
+   "name": "Frost Staff",
+   "title": "Frost Staff Crafting Specialist",
+   "iconItem": "T8_MAIN_FROSTSTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_FROSTSTAFFS_GLACIAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_FROSTSTAFFS",
+   "name": "Glacial Staff",
+   "title": "Glacial Staff Crafting Specialist",
+   "iconItem": "T8_2H_GLACIALSTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_FROSTSTAFFS_GREAT",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_FROSTSTAFFS",
+   "name": "Great Frost Staff",
+   "title": "Great Frost Staff Crafting Specialist",
+   "iconItem": "T8_2H_FROSTSTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_FROSTSTAFFS_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_FROSTSTAFFS",
+   "name": "Icicle Staff",
+   "title": "Icicle Staff Crafting Specialist",
+   "iconItem": "T4_2H_ICEGAUNTLETS_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_FROSTSTAFFS_KEEPER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_FROSTSTAFFS",
+   "name": "Hoarfrost Staff",
+   "title": "Hoarfrost Staff Crafting Specialist",
+   "iconItem": "T8_MAIN_FROSTSTAFF_KEEPER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_FROSTSTAFFS_UNDEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_FROSTSTAFFS",
+   "name": "Permafrost Prism",
+   "title": "Permafrost Prism Crafting Specialist",
+   "iconItem": "T8_2H_ICECRYSTAL_UNDEAD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_HAMMERS_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_HAMMERS",
+   "name": "Hand of Justice",
+   "title": "Hand of Justice Crafting Specialist",
+   "iconItem": "T8_2H_HAMMER_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_HAMMERS_CRYSTAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_HAMMERS",
+   "name": "Truebolt Hammer",
+   "title": "Truebolt Hammer Crafting Specialist",
+   "iconItem": "T8_2H_HAMMER_CRYSTAL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.0215,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_HAMMERS_GREAT",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_HAMMERS",
+   "name": "Great Hammer",
+   "title": "Great Hammer Crafting Specialist",
+   "iconItem": "T8_2H_HAMMER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_HAMMERS_HAMMER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_HAMMERS",
+   "name": "Hammer",
+   "title": "Hammer Crafting Specialist",
+   "iconItem": "T8_MAIN_HAMMER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_HAMMERS_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_HAMMERS",
+   "name": "Forge Hammers",
+   "title": "Forge Hammers Crafting Specialist",
+   "iconItem": "T8_2H_DUALHAMMER_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_HAMMERS_KEEPER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_HAMMERS",
+   "name": "Grovekeeper",
+   "title": "Grovekeeper Crafting Specialist",
+   "iconItem": "T8_2H_RAM_KEEPER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_HAMMERS_POLE",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_HAMMERS",
+   "name": "Polehammer",
+   "title": "Polehammer Crafting Specialist",
+   "iconItem": "T8_2H_POLEHAMMER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_HAMMERS_UNDEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_HAMMERS",
+   "name": "Tombhammer",
+   "title": "Tombhammer Crafting Specialist",
+   "iconItem": "T8_2H_HAMMER_UNDEAD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_HOLYSTAFFS_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_HOLYSTAFFS",
+   "name": "Hallowfall",
+   "title": "Hallowfall Crafting Specialist",
+   "iconItem": "T8_MAIN_HOLYSTAFF_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_HOLYSTAFFS_CRYSTAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_HOLYSTAFFS",
+   "name": "Exalted Staff",
+   "title": "Exalted Staff Crafting Specialist",
+   "iconItem": "T8_2H_HOLYSTAFF_CRYSTAL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.0215,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_HOLYSTAFFS_DIVINE",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_HOLYSTAFFS",
+   "name": "Divine Staff",
+   "title": "Divine Staff Crafting Specialist",
+   "iconItem": "T8_2H_DIVINESTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_HOLYSTAFFS_GREAT",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_HOLYSTAFFS",
+   "name": "Great Holy Staff",
+   "title": "Great Holy Staff Crafting Specialist",
+   "iconItem": "T8_2H_HOLYSTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_HOLYSTAFFS_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_HOLYSTAFFS",
+   "name": "Fallen Staff",
+   "title": "Fallen Staff Crafting Specialist",
+   "iconItem": "T8_2H_HOLYSTAFF_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_HOLYSTAFFS_HOLY",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_HOLYSTAFFS",
+   "name": "Holy Staff",
+   "title": "Holy Staff Crafting Specialist",
+   "iconItem": "T8_MAIN_HOLYSTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_HOLYSTAFFS_MORGANA",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_HOLYSTAFFS",
+   "name": "Lifetouch Staff",
+   "title": "Lifetouch Staff Crafting Specialist",
+   "iconItem": "T8_MAIN_HOLYSTAFF_MORGANA",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_HOLYSTAFFS_UNDEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_HOLYSTAFFS",
+   "name": "Redemption Staff",
+   "title": "Redemption Staff Crafting Specialist",
+   "iconItem": "T8_2H_HOLYSTAFF_UNDEAD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_KNUCKLES_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_KNUCKLES",
+   "name": "Fists of Avalon",
+   "title": "Fists of Avalon Crafting Specialist",
+   "iconItem": "T8_2H_KNUCKLES_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_KNUCKLES_CRYSTAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_KNUCKLES",
+   "name": "Forcepulse Bracers",
+   "title": "Forcepulse Bracer Crafting Specialist",
+   "iconItem": "T8_2H_KNUCKLES_CRYSTAL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.0215,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_KNUCKLES_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_KNUCKLES",
+   "name": "Hellfire Hands",
+   "title": "Hellfire Hands Crafting Specialist",
+   "iconItem": "T8_2H_KNUCKLES_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_KNUCKLES_KEEPER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_KNUCKLES",
+   "name": "Ursine Maulers",
+   "title": "Ursine Maulers Crafting Specialist",
+   "iconItem": "T8_2H_KNUCKLES_KEEPER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_KNUCKLES_MORGANA",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_KNUCKLES",
+   "name": "Ravenstrike Cestus",
+   "title": "Ravenstrike Cestus Crafting Specialist",
+   "iconItem": "T8_2H_KNUCKLES_MORGANA",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_KNUCKLES_SET1",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_KNUCKLES",
+   "name": "Brawler Gloves",
+   "title": "Brawler Gloves Crafting Specialist",
+   "iconItem": "T8_2H_KNUCKLES_SET1",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_KNUCKLES_SET2",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_KNUCKLES",
+   "name": "Battle Bracers",
+   "title": "Battle Bracers Crafting Specialist",
+   "iconItem": "T8_2H_KNUCKLES_SET2",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_KNUCKLES_SET3",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_KNUCKLES",
+   "name": "Spiked Gauntlets",
+   "title": "Spiked Gauntlets Crafting Specialist",
+   "iconItem": "T8_2H_KNUCKLES_SET3",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_MACES_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_MACES",
+   "name": "Oathkeepers",
+   "title": "Oathkeepers Crafting Specialist",
+   "iconItem": "T8_2H_DUALMACE_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_MACES_CRYSTAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_MACES",
+   "name": "Dreadstorm Monarch",
+   "title": "Dreadstorm Monarch Crafting Specialist",
+   "iconItem": "T8_MAIN_MACE_CRYSTAL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.0215,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_MACES_FLAIL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_MACES",
+   "name": "Morning Star",
+   "title": "Morning Star Crafting Specialist",
+   "iconItem": "T8_2H_FLAIL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_MACES_HEAVY",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_MACES",
+   "name": "Heavy Mace",
+   "title": "Heavy Mace Crafting Specialist",
+   "iconItem": "T8_2H_MACE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_MACES_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_MACES",
+   "name": "Incubus Mace",
+   "title": "Incubus Mace Crafting Specialist",
+   "iconItem": "T8_MAIN_MACE_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_MACES_KEEPER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_MACES",
+   "name": "Bedrock Mace",
+   "title": "Bedrock Mace Crafting Specialist",
+   "iconItem": "T8_MAIN_ROCKMACE_KEEPER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_MACES_MACE",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_MACES",
+   "name": "Mace",
+   "title": "Mace Crafting Specialist",
+   "iconItem": "T8_MAIN_MACE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_MACES_MORGANA",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_MACES",
+   "name": "Camlann Mace",
+   "title": "Camlann Mace Crafting Specialist",
+   "iconItem": "T8_2H_MACE_MORGANA",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_NATURESTAFFS_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_NATURESTAFFS",
+   "name": "Ironroot Staff",
+   "title": "Ironroot Staff Crafting Specialist",
+   "iconItem": "T8_MAIN_NATURESTAFF_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_NATURESTAFFS_CRYSTAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_NATURESTAFFS",
+   "name": "Forgebark Staff",
+   "title": "Forgebark Staff Crafting Specialist",
+   "iconItem": "T8_MAIN_NATURESTAFF_CRYSTAL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.0215,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_NATURESTAFFS_GREAT",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_NATURESTAFFS",
+   "name": "Great Nature Staff",
+   "title": "Great Nature Staff Crafting Specialist",
+   "iconItem": "T8_2H_NATURESTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_NATURESTAFFS_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_NATURESTAFFS",
+   "name": "Blight Staff",
+   "title": "Blight Staff Crafting Specialist",
+   "iconItem": "T8_2H_NATURESTAFF_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_NATURESTAFFS_KEEPER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_NATURESTAFFS",
+   "name": "Druidic Staff",
+   "title": "Druidic Staff Crafting Specialist",
+   "iconItem": "T8_MAIN_NATURESTAFF_KEEPER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_NATURESTAFFS_KEEPER2",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_NATURESTAFFS",
+   "name": "Rampant Staff",
+   "title": "Rampant Staff Crafting Specialist",
+   "iconItem": "T8_2H_NATURESTAFF_KEEPER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_NATURESTAFFS_NATURE",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_NATURESTAFFS",
+   "name": "Nature Staff",
+   "title": "Nature Staff Crafting Specialist",
+   "iconItem": "T8_MAIN_NATURESTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_NATURESTAFFS_WILD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_NATURESTAFFS",
+   "name": "Wild Staff",
+   "title": "Wild Staff Crafting Specialist",
+   "iconItem": "T8_2H_WILDSTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_QUARTERSTAFFS_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_QUARTERSTAFFS",
+   "name": "Grailseeker",
+   "title": "Grailseeker Crafting Specialist",
+   "iconItem": "T8_2H_QUARTERSTAFF_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_QUARTERSTAFFS_CRYSTAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_QUARTERSTAFFS",
+   "name": "Phantom Twinblade",
+   "title": "Phantom Twinblade Crafting Specialist",
+   "iconItem": "T8_2H_DOUBLEBLADEDSTAFF_CRYSTAL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.0215,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_QUARTERSTAFFS_DOUBLEBLADED",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_QUARTERSTAFFS",
+   "name": "Double Bladed Staff",
+   "title": "Double-Bladed Staff Crafting Specialist",
+   "iconItem": "T8_2H_DOUBLEBLADEDSTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_QUARTERSTAFFS_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_QUARTERSTAFFS",
+   "name": "Soulscythe",
+   "title": "Soulscythe Crafting Specialist",
+   "iconItem": "T8_2H_TWINSCYTHE_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_QUARTERSTAFFS_IRONCLAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_QUARTERSTAFFS",
+   "name": "Iron-clad Staff",
+   "title": "Ironclad Staff Crafting Specialist",
+   "iconItem": "T8_2H_IRONCLADEDSTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_QUARTERSTAFFS_KEEPER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_QUARTERSTAFFS",
+   "name": "Staff of Balance",
+   "title": "Staff of Balance Crafting Specialist",
+   "iconItem": "T8_2H_ROCKSTAFF_KEEPER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_QUARTERSTAFFS_MORGANA",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_QUARTERSTAFFS",
+   "name": "Black Monk Staff",
+   "title": "Black Monk Staff Crafting Specialist",
+   "iconItem": "T8_2H_COMBATSTAFF_MORGANA",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_QUARTERSTAFFS_QUARTERSTAFF",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_QUARTERSTAFFS",
+   "name": "Quarterstaff",
+   "title": "Quarterstaff Crafting Specialist",
+   "iconItem": "T8_2H_QUARTERSTAFF",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SHAPESHIFTER_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SHAPESHIFTER",
+   "name": "Lightcaller",
+   "title": "Lightcaller Crafting Specialist",
+   "iconItem": "T8_2H_SHAPESHIFTER_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SHAPESHIFTER_CRYSTAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SHAPESHIFTER",
+   "name": "Stillgaze Staff",
+   "title": "Stillgaze Staff Crafting Specialist",
+   "iconItem": "T8_2H_SHAPESHIFTER_CRYSTAL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.0215,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SHAPESHIFTER_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SHAPESHIFTER",
+   "name": "Hellspawn Staff",
+   "title": "Hellspawn Staff Crafting Specialist",
+   "iconItem": "T8_2H_SHAPESHIFTER_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SHAPESHIFTER_KEEPER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SHAPESHIFTER",
+   "name": "Earthrune Staff",
+   "title": "Earthrune Staff Crafting Specialist",
+   "iconItem": "T8_2H_SHAPESHIFTER_KEEPER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SHAPESHIFTER_MORGANA",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SHAPESHIFTER",
+   "name": "Bloodmoon Staff",
+   "title": "Bloodmoon Staff Crafting Specialist",
+   "iconItem": "T8_2H_SHAPESHIFTER_MORGANA",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SHAPESHIFTER_SET1",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SHAPESHIFTER",
+   "name": "Prowling Staff",
+   "title": "Prowling Staff Crafting Specialist",
+   "iconItem": "T8_2H_SHAPESHIFTER_SET1",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SHAPESHIFTER_SET2",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SHAPESHIFTER",
+   "name": "Rootbound Staff",
+   "title": "Rootbound Staff Crafting Specialist",
+   "iconItem": "T8_2H_SHAPESHIFTER_SET2",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SHAPESHIFTER_SET3",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SHAPESHIFTER",
+   "name": "Primal Staff",
+   "title": "Primal Staff Crafting Specialist",
+   "iconItem": "T8_2H_SHAPESHIFTER_SET3",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SPEARS_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SPEARS",
+   "name": "Daybreaker",
+   "title": "Daybreaker Crafting Specialist",
+   "iconItem": "T8_MAIN_SPEAR_LANCE_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SPEARS_CRYSTAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SPEARS",
+   "name": "Rift Glaive",
+   "title": "Rift Glaive Crafting Specialist",
+   "iconItem": "T8_2H_GLAIVE_CRYSTAL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.0215,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SPEARS_GLAIVE",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SPEARS",
+   "name": "Glaive",
+   "title": "Glaive Crafting Specialist",
+   "iconItem": "T8_2H_GLAIVE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SPEARS_GREAT",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SPEARS",
+   "name": "Pike",
+   "title": "Pike Crafting Specialist",
+   "iconItem": "T8_2H_SPEAR",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SPEARS_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SPEARS",
+   "name": "Spirithunter",
+   "title": "Spirithunter Crafting Specialist",
+   "iconItem": "T8_2H_HARPOON_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SPEARS_KEEPER",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SPEARS",
+   "name": "Heron Spear",
+   "title": "Heron Spear Crafting Specialist",
+   "iconItem": "T8_MAIN_SPEAR_KEEPER",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SPEARS_SPEAR",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SPEARS",
+   "name": "Spear",
+   "title": "Spear Crafting Specialist",
+   "iconItem": "T8_MAIN_SPEAR",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SPEARS_UNDEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SPEARS",
+   "name": "Trinity Spear",
+   "title": "Trinity Spear Crafting Specialist",
+   "iconItem": "T8_2H_TRIDENT_UNDEAD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SWORDS_AVALON",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SWORDS",
+   "name": "Kingmaker",
+   "title": "Kingmaker Crafting Specialist",
+   "iconItem": "T8_2H_CLAYMORE_AVALON",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SWORDS_CLAYMORE",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SWORDS",
+   "name": "Claymore",
+   "title": "Claymore Crafting Specialist",
+   "iconItem": "T4_2H_CLAYMORE",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SWORDS_CRYSTAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SWORDS",
+   "name": "Infinity Blade",
+   "title": "Infinity Blade Crafting Specialist",
+   "iconItem": "T8_MAIN_SWORD_CRYSTAL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.0215,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SWORDS_DUAL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SWORDS",
+   "name": "Dual Swords",
+   "title": "Dual Swords Crafting Specialist",
+   "iconItem": "T8_2H_DUALSWORD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SWORDS_HELL",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SWORDS",
+   "name": "Carving Sword",
+   "title": "Carving Sword Crafting Specialist",
+   "iconItem": "T8_2H_CLEAVER_HELL",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SWORDS_MORGANA",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SWORDS",
+   "name": "Clarent Blade",
+   "title": "Clarent Blade Crafting Specialist",
+   "iconItem": "T8_MAIN_SCIMITAR_MORGANA",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SWORDS_SWORD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SWORDS",
+   "name": "Broadsword",
+   "title": "Sword Crafting Specialist",
+   "iconItem": "T8_MAIN_SWORD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_SWORDS_UNDEAD",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "weapons",
+   "parentId": "CRAFT_SWORDS",
+   "name": "Galatine Pair",
+   "title": "Galatine Pair Crafting Specialist",
+   "iconItem": "T8_2H_DUALSCIMITAR_UNDEAD",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": [
+    {
+     "perLevel": 0.15,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "group"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_FIBER_T4",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "fiber",
+   "parentId": null,
+   "name": "Fiber T4",
+   "title": "Adept Fiber Weaver",
+   "iconItem": "T8_CLOTH",
+   "tier": 4,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 4,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_FIBER_T5",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "fiber",
+   "parentId": null,
+   "name": "Fiber T5",
+   "title": "Expert Fiber Weaver",
+   "iconItem": "T8_CLOTH",
+   "tier": 5,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 5
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 5,
+     "maxTier": 5,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_FIBER_T6",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "fiber",
+   "parentId": null,
+   "name": "Fiber T6",
+   "title": "Master Fiber Weaver",
+   "iconItem": "T8_CLOTH",
+   "tier": 6,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 6
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 6,
+     "maxTier": 6,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_FIBER_T7",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "fiber",
+   "parentId": null,
+   "name": "Fiber T7",
+   "title": "Grandmaster Fiber Weaver",
+   "iconItem": "T8_CLOTH",
+   "tier": 7,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 7
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 7,
+     "maxTier": 7,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_FIBER_T8",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "fiber",
+   "parentId": null,
+   "name": "Fiber T8",
+   "title": "Elder Fiber Weaver",
+   "iconItem": "T8_CLOTH",
+   "tier": 8,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 8,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_HIDE_T4",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "hide",
+   "parentId": null,
+   "name": "Hide T4",
+   "title": "Adept Hide Tanner",
+   "iconItem": "T8_LEATHER",
+   "tier": 4,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 4,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_HIDE_T5",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "hide",
+   "parentId": null,
+   "name": "Hide T5",
+   "title": "Expert Hide Tanner",
+   "iconItem": "T8_LEATHER",
+   "tier": 5,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 5
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 5,
+     "maxTier": 5,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_HIDE_T6",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "hide",
+   "parentId": null,
+   "name": "Hide T6",
+   "title": "Master Hide Tanner",
+   "iconItem": "T8_LEATHER",
+   "tier": 6,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 6
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 6,
+     "maxTier": 6,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_HIDE_T7",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "hide",
+   "parentId": null,
+   "name": "Hide T7",
+   "title": "Grandmaster Hide Tanner",
+   "iconItem": "T8_LEATHER",
+   "tier": 7,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 7
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 7,
+     "maxTier": 7,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_HIDE_T8",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "hide",
+   "parentId": null,
+   "name": "Hide T8",
+   "title": "Elder Hide Tanner",
+   "iconItem": "T8_LEATHER",
+   "tier": 8,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 8,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_ORE_T4",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "ore",
+   "parentId": null,
+   "name": "Ore T4",
+   "title": "Adept Ore Smelter",
+   "iconItem": "T8_METALBAR",
+   "tier": 4,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 4,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_ORE_T5",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "ore",
+   "parentId": null,
+   "name": "Ore T5",
+   "title": "Expert Ore Smelter",
+   "iconItem": "T8_METALBAR",
+   "tier": 5,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 5
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 5,
+     "maxTier": 5,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_ORE_T6",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "ore",
+   "parentId": null,
+   "name": "Ore T6",
+   "title": "Master Ore Smelter",
+   "iconItem": "T8_METALBAR",
+   "tier": 6,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 6
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 6,
+     "maxTier": 6,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_ORE_T7",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "ore",
+   "parentId": null,
+   "name": "Ore T7",
+   "title": "Grandmaster Ore Smelter",
+   "iconItem": "T8_METALBAR",
+   "tier": 7,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 7
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 7,
+     "maxTier": 7,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_ORE_T8",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "ore",
+   "parentId": null,
+   "name": "Ore T8",
+   "title": "Elder Ore Smelter",
+   "iconItem": "T8_METALBAR",
+   "tier": 8,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 8,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_ROCK_T4",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "stone",
+   "parentId": null,
+   "name": "Stone T4",
+   "title": "Adept Stone Cutter",
+   "iconItem": "T8_STONEBLOCK",
+   "tier": 4,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 4,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_ROCK_T5",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "stone",
+   "parentId": null,
+   "name": "Stone T5",
+   "title": "Expert Stone Cutter",
+   "iconItem": "T8_STONEBLOCK",
+   "tier": 5,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 5
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 5,
+     "maxTier": 5,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_ROCK_T6",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "stone",
+   "parentId": null,
+   "name": "Stone T6",
+   "title": "Master Stone Cutter",
+   "iconItem": "T8_STONEBLOCK",
+   "tier": 6,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 6
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 6,
+     "maxTier": 6,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_ROCK_T7",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "stone",
+   "parentId": null,
+   "name": "Stone T7",
+   "title": "Grandmaster Stone Cutter",
+   "iconItem": "T8_STONEBLOCK",
+   "tier": 7,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 7
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 7,
+     "maxTier": 7,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_ROCK_T8",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "stone",
+   "parentId": null,
+   "name": "Stone T8",
+   "title": "Elder Stone Cutter",
+   "iconItem": "T8_STONEBLOCK",
+   "tier": 8,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 8,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_WOOD_T4",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "wood",
+   "parentId": null,
+   "name": "Wood T4",
+   "title": "Adept Wood Planer",
+   "iconItem": "T8_PLANKS",
+   "tier": 4,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 4,
+     "maxTier": 4,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_WOOD_T5",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "wood",
+   "parentId": null,
+   "name": "Wood T5",
+   "title": "Expert Wood Planer",
+   "iconItem": "T8_PLANKS",
+   "tier": 5,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 5
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 5,
+     "maxTier": 5,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_WOOD_T6",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "wood",
+   "parentId": null,
+   "name": "Wood T6",
+   "title": "Master Wood Planer",
+   "iconItem": "T8_PLANKS",
+   "tier": 6,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 6
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 6,
+     "maxTier": 6,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_WOOD_T7",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "wood",
+   "parentId": null,
+   "name": "Wood T7",
+   "title": "Grandmaster Wood Planer",
+   "iconItem": "T8_PLANKS",
+   "tier": 7,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 7
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 7,
+     "maxTier": 7,
+     "appliesTo": "self"
+    }
+   ]
+  },
+  {
+   "id": "CRAFT_REFINE_WOOD_T8",
+   "kind": "refining",
+   "role": "specialization",
+   "group": "wood",
+   "parentId": null,
+   "name": "Wood T8",
+   "title": "Elder Wood Planer",
+   "iconItem": "T8_PLANKS",
+   "tier": 8,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 8
+    }
+   ],
+   "focus": [
+    {
+     "perLevel": 0.3,
+     "minTier": 4,
+     "maxTier": 8,
+     "appliesTo": "self"
+    },
+    {
+     "perLevel": 2.5,
+     "minTier": 8,
+     "maxTier": 8,
+     "appliesTo": "self"
+    }
+   ]
+  }
+ ]
+}
