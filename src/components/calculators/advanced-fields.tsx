@@ -42,6 +42,7 @@ export function AdvancedFields({
   onSellCity,
   saleMethod,
   onSaleMethod,
+  cities = MARKET_LOCATIONS,
   children,
 }: {
   formId: string;
@@ -53,6 +54,8 @@ export function AdvancedFields({
   onSellCity: (city: string) => void;
   saleMethod: string;
   onSaleMethod: (method: string) => void;
+  /** Cities offered for selling. Defaults to every market location. */
+  cities?: readonly string[];
   /** Extra controls for the "Selling" group, for example the quality sold. */
   children?: React.ReactNode;
 }) {
@@ -72,7 +75,7 @@ export function AdvancedFields({
         </Field>
         <Field label="Selling city" htmlFor={id("sell")} hint="Where you sell the result">
           <NativeSelect id={id("sell")} name="sellCity" form={formId} value={sellCity} onChange={(e) => onSellCity(e.target.value)}>
-            {MARKET_LOCATIONS.map((c) => (
+            {cities.map((c) => (
               <option key={c}>{c}</option>
             ))}
           </NativeSelect>

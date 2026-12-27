@@ -1,7 +1,8 @@
 import "server-only";
-import { eq } from "drizzle-orm";
+import { and, eq, lt } from "drizzle-orm";
 import { db } from "@/db";
 import { userOnboarding, users } from "@/db/schema";
+import { CURRENT_SPECS_VERSION } from "@/lib/albion/specializations/version";
 
 /** True once the user has finished the first-time setup. */
 export async function isOnboardingComplete(userId: string): Promise<boolean> {
@@ -11,7 +12,23 @@ export async function isOnboardingComplete(userId: string): Promise<boolean> {
 
 /** Marks the setup as done. Safe to call again. */
 export async function markOnboardingComplete(userId: string) {
-  await db.insert(userOnboarding).values({ userId }).onConflictDoNothing();
+  await db.insert(userOnboarding).values({ userId, specsVersion: CURRENT_SPECS_VERSION }).onConflictDoNothing();
+}
+/** True when the user finished setup before the newest specializations were added and has not seen the notice. */
+export async function hasNewSpecializations(userId: string): Promise<boolean> {
+  const [row] = await db
+    .select({ v: userOnboarding.specsVersion })
+    .from(userOnboarding)
+    .where(and(eq(userOnboarding.userId, userId), lt(userOnboarding.specsVersion, CURRENT_SPECS_VERSION)))
+    .limit(1);
+  return Boolean(row);
+}
+/** Marks the newest specializations as seen. Safe to call again. */
+export async function acknowledgeNewSpecializations(userId: string) {
+  await db
+    .update(userOnboarding)
+    .set({ specsVersion: CURRENT_SPECS_VERSION })
+    .where(and(eq(userOnboarding.userId, userId), lt(userOnboarding.specsVersion, CURRENT_SPECS_VERSION)));
 }
 
 /**

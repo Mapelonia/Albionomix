@@ -10,6 +10,7 @@ export const CRAFTING_GROUPS: readonly { key: CraftingGroup; label: string }[] =
   { key: "gathering", label: "Gathering equipment" },
   { key: "tools", label: "Tools" },
   { key: "other", label: "Other craftable items" },
+  { key: "animals", label: "Animal breeding" },
 ];
 
 export const REFINING_GROUPS: readonly { key: RefiningGroup; label: string; product: string }[] = [

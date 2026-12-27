@@ -7,6 +7,7 @@ import { LIMITS } from "@/config/albion";
 import { errorState, successState, validationError, type ActionState } from "@/lib/action-state";
 import { requireUser } from "@/lib/auth/session";
 import { CALCULATOR_PATHS, pickRemembered, type CalculatorKind } from "@/lib/calculators/common";
+import { parseAnimalParams } from "@/lib/animals/options";
 import { parseCraftingParams } from "@/lib/crafting/options";
 import { logError } from "@/lib/log";
 import { parseRefiningParams } from "@/lib/refining/options";
@@ -16,7 +17,7 @@ import { deleteCalculatorSelection, saveCalculatorSelection } from "@/server/que
 import { getPreferences } from "@/server/queries/preferences";
 import { deleteOverrideOfType, countOverrides, overrideExists, upsertOverride } from "@/server/queries/price-overrides";
 
-const kindSchema = z.enum(["crafting", "refining"]);
+const kindSchema = z.enum(["crafting", "refining", "animals"]);
 
 /**
  * Remembers what the player just calculated, so the calculator opens on it next time. Only values
@@ -40,7 +41,17 @@ export async function saveCalculatorSelectionAction(kind: CalculatorKind, values
             });
             return r.submitted && !r.error;
           })()
-        : (() => {
+        : k.data === "animals"
+          ? (() => {
+              const r = parseAnimalParams(values, {
+                server: prefs.server,
+                location: prefs.craftingCity,
+                stationFee: prefs.craftingStationFee,
+                availableFocus: prefs.focusPoints,
+              });
+              return r.submitted && !r.error;
+            })()
+          : (() => {
             const r = parseRefiningParams(values, {
               server: prefs.server,
               refineCity: prefs.refiningCity,
@@ -110,6 +121,6 @@ export async function saveCalculatorPriceAction(_prev: ActionState, formData: Fo
     logError("calculator.price", error);
     return errorState("Could not save the price. Please try again.");
   }
-  for (const path of ["/market-prices", "/crafting-calculator", "/refining-calculator", "/focus-optimizer", "/dashboard"]) revalidatePath(path);
+  for (const path of ["/market-prices", "/crafting-calculator", "/refining-calculator", "/animal-production", "/focus-optimizer", "/dashboard"]) revalidatePath(path);
   return successState(price === undefined ? "Your price was removed." : "Your price was saved.");
 }

@@ -4,7 +4,8 @@
  * Armor material and slot come straight from the game data (shop subcategory, for example
  * "cloth_helmet" = Cowls). The game data has no Melee / Ranged / Magic grouping, so that level is a
  * fixed mapping from weapon type, listed in WEAPON_CLASS below. Gathering gear and tools are told
- * apart by item id (tools start with 2H_TOOL_).
+ * apart by item id (tools start with 2H_TOOL_). Food and potion categories are the game's own shop
+ * subcategories (for example "omelettes", "heal").
  */
 export type CategoryNode = {
   /** Path-like id, for example "armor/cloth/robes". Leaves hold items. */
@@ -15,7 +16,11 @@ export type CategoryNode = {
   children?: CategoryNode[];
 };
 
-export const ROOT_LABEL = "Equipment";
+/** Item id shown as a category picture: samples with a tier prefix keep it, others are drawn at tier 4. */
+export const sampleImageId = (sample: string) => (/^T[1-8]_/.test(sample) ? sample : `T4_${sample}`);
+/** Item family of a category sample, without the tier prefix. */
+export const sampleBase = (sample: string) => sample.replace(/^T[1-8]_/, "");
+export const ROOT_LABEL = "Crafting";
 
 const armorSet = (id: string, label: string, mat: string, names: [string, string, string]): CategoryNode => ({
   id: `armor/${id}`,
@@ -34,6 +39,35 @@ const weapon = (cls: string, id: string, label: string, sample: string): Categor
   sample,
 });
 
+const FOOD_SUBS: [string, string, string][] = [
+  ["soups", "Soups", "T3_MEAL_SOUP"],
+  ["salads", "Salads", "T4_MEAL_SALAD"],
+  ["pies", "Pies", "T3_MEAL_PIE"],
+  ["omelettes", "Omelettes", "T3_MEAL_OMELETTE"],
+  ["stews", "Stews", "T4_MEAL_STEW"],
+  ["sandwiches", "Sandwiches", "T4_MEAL_SANDWICH"],
+  ["roasts", "Roasts", "T3_MEAL_ROAST"],
+];
+/** Potion shop subcategory, label and a sample item. Names are the in-game potion names. */
+const POTION_SUBS: [string, string, string][] = [
+  ["heal", "Healing Potions", "POTION_HEAL"],
+  ["energy", "Energy Potions", "POTION_ENERGY"],
+  ["poison", "Poison Potions", "POTION_COOLDOWN"],
+  ["resistance", "Resistance Potions", "T3_POTION_STONESKIN"],
+  ["gigantify", "Gigantify Potions", "T3_POTION_REVIVE"],
+  ["slowfield", "Sticky Potions", "T3_POTION_SLOWFIELD"],
+  ["invisibility", "Invisibility Potions", "T8_POTION_CLEANSE"],
+  ["calming", "Calming Potions", "T3_POTION_MOB_RESET"],
+  ["cleanse", "Cleansing Potions", "T3_POTION_CLEANSE2"],
+  ["acid", "Acid Potions", "T3_POTION_ACID"],
+  ["berserk", "Berserk Potions", "POTION_BERSERK"],
+  ["lava", "Hellfire Potions", "POTION_LAVA"],
+  ["gather", "Gathering Potions", "POTION_GATHER"],
+  ["tornado", "Tornado in a Bottle", "POTION_TORNADO"],
+  ["lifeward", "Lifeward Potions", "POTION_LIFEWARD"],
+];
+const FOOD_LEAF = new Set(FOOD_SUBS.map(([id]) => id));
+const POTION_LEAF = new Set(POTION_SUBS.map(([id]) => id));
 export const EQUIPMENT_TREE: CategoryNode[] = [
   {
     id: "armor",
@@ -88,6 +122,25 @@ export const EQUIPMENT_TREE: CategoryNode[] = [
     ],
   },
   {
+    id: "food",
+    label: "Food",
+    sample: "T3_MEAL_OMELETTE",
+    children: [
+      ...FOOD_SUBS.map(([id, label, sample]): CategoryNode => ({ id: `food/${id}`, label, sample })),
+      { id: "food/ingredients", label: "Butter, Flour and Bread", sample: "BREAD" },
+    ],
+  },
+  {
+    id: "potions",
+    label: "Potions",
+    sample: "POTION_HEAL",
+    children: [
+      ...POTION_SUBS.map(([id, label, sample]): CategoryNode => ({ id: `potions/${id}`, label, sample })),
+      { id: "potions/alcohol", label: "Alcohol", sample: "T6_ALCOHOL" },
+    ],
+  },
+  { id: "mounts", label: "Mounts", sample: "MOUNT_HORSE" },
+  {
     id: "other",
     label: "Other Equipment",
     sample: "OFF_SHIELD",
@@ -130,8 +183,16 @@ const ARMOR_SLOT: Record<string, Record<string, string>> = {
  * Leaf category of an item family, from its game data shop category (`c`), subcategory (`s`) and
  * base id. Null when the item fits nowhere in the tree.
  */
-export function categorize(c: string, s: string | null, base: string): string | null {
+export function categorize(c: string, s: string | null, base: string, sub2?: string | null): string | null {
   const sub = s ?? "";
+  if (c === "mounts") return "mounts";
+  if (c === "consumables" || c === "farming") {
+    if (sub2 === "butter" || sub2 === "flour" || sub2 === "bread") return "food/ingredients";
+    if (sub2 === "alcohol") return "potions/alcohol";
+    if (sub === "food" && sub2 && FOOD_LEAF.has(sub2)) return `food/${sub2}`;
+    if (sub === "potions" && sub2 && POTION_LEAF.has(sub2)) return `potions/${sub2}`;
+    return null;
+  }
   if (ARMOR_SLOT[c]) {
     const slot = ARMOR_SLOT[c][sub];
     return slot ? `armor/${sub.split("_")[0]}/${slot}` : null;

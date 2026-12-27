@@ -2,6 +2,7 @@ import { CalculatorResults } from "@/components/calculators/calculator-results";
 import { ALBION_SERVERS } from "@/config/albion";
 import type { CraftingResult } from "@/lib/crafting/calculate";
 import type { CraftingParams } from "@/lib/crafting/types";
+import { findOption } from "@/lib/crafting/options";
 import type { PricingMode } from "@/lib/market/pricing";
 
 export function CraftingResults({
@@ -29,6 +30,8 @@ export function CraftingResults({
   setupFeePercent: number;
   restored?: boolean;
 }) {
+  const group = findOption(params.item)?.group;
+  const consumable = group === "food" || group === "potions";
   const serverLabel = ALBION_SERVERS.find((s) => s.value === params.server)?.label ?? params.server;
   return (
     <CalculatorResults
@@ -56,6 +59,13 @@ export function CraftingResults({
       focusRequested={params.focus}
       cityLabel={`City bonus (${params.craftCity})`}
       noCityBonusNote={`${params.craftCity} has no crafting bonus for this item.`}
+      stationNote={
+        consumable
+          ? "The game data does not state the station fee formula for food and potions. The equipment formula is used here, so treat this fee as an estimate."
+          : group === "mounts"
+            ? "The game data does not state the station fee formula for mounts. The equipment formula is used here, so treat this fee as an estimate."
+            : undefined
+      }
       returnsNote="When you craft, the game gives back part of the materials. Only returnable materials count."
     />
   );

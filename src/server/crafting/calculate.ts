@@ -5,8 +5,10 @@ import {
   cityCraftingBonus,
   getRecipeFamily,
   getTierRecipe,
-  ingredientId,
   ingredientValue,
+  marketIngredientId,
+  recipeIngredients,
+  stationFeeKnown,
 } from "@/lib/albion/recipes";
 import { calculateCrafting, type CraftingIngredient, type CraftingResult } from "@/lib/crafting/calculate";
 import type { CraftingParams } from "@/lib/crafting/options";
@@ -29,7 +31,7 @@ export function craftingItemIds(p: Pick<CraftingParams, "item" | "tier" | "encha
   if (!recipe) return null;
   return {
     productId: buildItemId({ b: p.item }, p.tier, p.enchant),
-    materialIds: recipe.i.map((ing) => ingredientId(ing, p.enchant)),
+    materialIds: recipeIngredients(recipe, p.enchant).map((ing) => marketIngredientId(ing, p.enchant)),
   };
 }
 
@@ -60,12 +62,13 @@ export async function runCraftingCalculation(
   }
   const productPrice = productCells.get(cellKey(ids.productId, p.sellCity, p.quality))?.[p.saleMethod === "order" ? "sell" : "buy"] ?? null;
 
-  const ingredients: CraftingIngredient[] = recipe.i.map((ing) => ({
-    id: ingredientId(ing, p.enchant),
+  const feeKnown = stationFeeKnown(recipe, p.enchant);
+  const ingredients: CraftingIngredient[] = recipeIngredients(recipe, p.enchant).map((ing) => ({
+    id: marketIngredientId(ing, p.enchant),
     n: ing.n,
     returnable: ing.r === 1,
-    // recipe.v === 0 marks a recipe with an ingredient that has no item value in the game data.
-    itemValue: recipe.v === 0 ? null : (ingredientValue(ing, p.enchant) ?? null),
+    // An ingredient with no item value in the game data makes the station fee unknown.
+    itemValue: !feeKnown ? null : (ingredientValue(ing, p.enchant) ?? null),
   }));
 
   const result = calculateCrafting({

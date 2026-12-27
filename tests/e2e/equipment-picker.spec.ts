@@ -27,7 +27,7 @@ test("browse categories with breadcrumbs, choose an item and calculate", async (
   // Going back up through the breadcrumbs.
   await crumbs.getByRole("button", { name: "Cloth" }).click();
   await expect(crumbs.locator('[aria-current="page"]')).toHaveText("Cloth");
-  await crumbs.getByRole("button", { name: "Equipment" }).click();
+  await crumbs.getByRole("button", { name: "Crafting" }).click();
   await expect(page.getByRole("button", { name: /^Weapons/ })).toBeVisible();
 
   await page.getByRole("button", { name: /^Weapons/ }).click();

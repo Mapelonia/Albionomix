@@ -21,7 +21,15 @@ const GROUP_OF_CATEGORY: Record<string, CraftingGroupKey> = {
   bags: "bags",
   capes: "capes",
   gathering: "gathering",
+  mounts: "mounts",
 };
+/** Group of a food, potion or ingredient family, from the recipe data. */
+function consumableGroup(group: string | undefined, sub: string | null | undefined): CraftingGroupKey | null {
+  if (group === "food") return "food";
+  if (group === "potions") return "potions";
+  if (group === "products") return sub === "alcohol" ? "potions" : "food";
+  return null;
+}
 
 /** Lowest tier offered. Items up to tier 2 are crafted for free (game data), so there is nothing to optimize. */
 export const MIN_TIER = FREE_CRAFTING_MAX_TIER + 1;
@@ -36,22 +44,27 @@ export function craftingItemOptions(): ItemOption[] {
   if (cache) return cache;
   const out: ItemOption[] = [];
   for (const fam of itemFamilies) {
-    const group = GROUP_OF_CATEGORY[fam.c];
     const recipe = getRecipeFamily(fam.b);
+    const group = GROUP_OF_CATEGORY[fam.c] ?? (recipe ? consumableGroup(recipe.group, recipe.sub) : null);
     if (!group || !recipe) continue;
+    // Equipment with an unknown item value is left out. Food, potions and mounts stay, because their
+    // profit is still available when the station fee rate is 0 (see the calculator message).
+    const needsValue = !(group === "food" || group === "potions" || group === "mounts");
     const tiers = Object.entries(recipe.tiers)
-      .filter(([t, r]) => Number(t) >= MIN_TIER && r.v !== 0)
+      .filter(([t, r]) => Number(t) >= MIN_TIER && (!needsValue || r.v !== 0))
       .map(([t, r]) => ({ t: Number(t), e: r.f.length - 1 }))
       .sort((a, b) => a.t - b.t);
     if (tiers.length === 0) continue;
     const tn = typeof fam.n === "string" ? undefined : Object.fromEntries(tiers.map((t) => [t.t, familyName(fam, t.t)]));
+    const cat = categorize(fam.c, fam.s, fam.b, recipe.sub) ?? "";
+    if (!cat && !needsValue) continue;
     out.push({
       b: fam.b,
       name: familyName(fam, tiers[0].t),
       group,
       tiers,
       q: Boolean(fam.q),
-      cat: categorize(fam.c, fam.s, fam.b) ?? "",
+      cat,
       ...(tn ? { tn } : {}),
     });
   }

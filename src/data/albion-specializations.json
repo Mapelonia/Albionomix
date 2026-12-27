@@ -10,6 +10,167 @@
  },
  "nodes": [
   {
+   "id": "FARM_ANIMALS",
+   "kind": "crafting",
+   "role": "mastery",
+   "group": "animals",
+   "parentId": null,
+   "name": "Animal Breeder",
+   "title": "Animal Breeder",
+   "iconItem": "T8_FARM_HORSE_BABY",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [
+    {
+     "level": 1,
+     "tier": 4
+    },
+    {
+     "level": 10,
+     "tier": 5
+    },
+    {
+     "level": 30,
+     "tier": 6
+    },
+    {
+     "level": 60,
+     "tier": 7
+    },
+    {
+     "level": 100,
+     "tier": 8
+    }
+   ],
+   "focus": []
+  },
+  {
+   "id": "FARM_ANIMALS_CHICKEN",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "animals",
+   "parentId": "FARM_ANIMALS",
+   "name": "Chicken Breeder",
+   "title": "Chicken Breeder",
+   "iconItem": "T3_FARM_CHICKEN_BABY",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": []
+  },
+  {
+   "id": "FARM_ANIMALS_COW",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "animals",
+   "parentId": "FARM_ANIMALS",
+   "name": "Cow Breeder",
+   "title": "Cow Breeder",
+   "iconItem": "T8_FARM_COW_BABY",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": []
+  },
+  {
+   "id": "FARM_ANIMALS_GOAT",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "animals",
+   "parentId": "FARM_ANIMALS",
+   "name": "Goat Breeder",
+   "title": "Goat Breeder",
+   "iconItem": "T4_FARM_GOAT_BABY",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": []
+  },
+  {
+   "id": "FARM_ANIMALS_GOOSE",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "animals",
+   "parentId": "FARM_ANIMALS",
+   "name": "Goose Breeder",
+   "title": "Goose Breeder",
+   "iconItem": "T5_FARM_GOOSE_BABY",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": []
+  },
+  {
+   "id": "FARM_ANIMALS_HORSE",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "animals",
+   "parentId": "FARM_ANIMALS",
+   "name": "Horse Breeder",
+   "title": "Horse Breeder",
+   "iconItem": "T8_FARM_HORSE_BABY",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": []
+  },
+  {
+   "id": "FARM_ANIMALS_OX",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "animals",
+   "parentId": "FARM_ANIMALS",
+   "name": "Ox Breeder",
+   "title": "Ox Breeder",
+   "iconItem": "T8_FARM_OX_BABY",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": []
+  },
+  {
+   "id": "FARM_ANIMALS_PIG",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "animals",
+   "parentId": "FARM_ANIMALS",
+   "name": "Pig Breeder",
+   "title": "Pig Breeder",
+   "iconItem": "T7_FARM_PIG_BABY",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": []
+  },
+  {
+   "id": "FARM_ANIMALS_RARE",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "animals",
+   "parentId": "FARM_ANIMALS",
+   "name": "Rare Animal Breeder",
+   "title": "Rare Animal Breeder",
+   "iconItem": "T8_FARM_DIREWOLF_BABY",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": []
+  },
+  {
+   "id": "FARM_ANIMALS_SHEEP",
+   "kind": "crafting",
+   "role": "specialization",
+   "group": "animals",
+   "parentId": "FARM_ANIMALS",
+   "name": "Sheep Breeder",
+   "title": "Sheep Breeder",
+   "iconItem": "T6_FARM_SHEEP_BABY",
+   "tier": null,
+   "maxLevel": 100,
+   "unlocks": [],
+   "focus": []
+  },
+  {
    "id": "CRAFT_CLOTH_ARMORS",
    "kind": "crafting",
    "role": "mastery",

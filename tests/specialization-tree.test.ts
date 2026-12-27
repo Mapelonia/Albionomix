@@ -1,3 +1,4 @@
+import { sampleBase } from "@/lib/crafting/equipment-tree";
 import { describe, expect, it } from "vitest";
 import { getFamily } from "@/lib/albion/items";
 import { nodesOfKind, toUiNode } from "@/lib/albion/specializations/catalog";
@@ -33,7 +34,7 @@ describe("specialization categories", () => {
   });
 
   it("reuses the equipment hierarchy", () => {
-    expect(CRAFTING_SPEC_TREE.map((n) => n.label)).toEqual(["Armor", "Weapons", "Other Equipment", "Consumables"]);
+    expect(CRAFTING_SPEC_TREE.map((n) => n.label)).toEqual(["Armor", "Weapons", "Other Equipment", "Consumables", "Animal Breeding"]);
     const robes = walk(CRAFTING_SPEC_TREE).find((n) => n.id === "armor/cloth/robes")!;
     expect(robes.label).toBe("Robes");
     const robeNodes = crafting.filter((n) => leafOfNode("crafting", n) === robes.id).map((n) => n.name);
@@ -42,7 +43,7 @@ describe("specialization categories", () => {
   });
 
   it("has a real item for every category picture", () => {
-    for (const n of walk(CRAFTING_SPEC_TREE)) expect(getFamily(n.sample), n.id).toBeDefined();
+    for (const n of walk(CRAFTING_SPEC_TREE)) expect(getFamily(sampleBase(n.sample)), n.id).toBeDefined();
   });
 
   it("groups refining by resource", () => {

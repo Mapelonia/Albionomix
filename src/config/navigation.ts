@@ -5,6 +5,7 @@ import {
   Settings,
   Sparkles,
   Flame,
+  PawPrint,
   Target,
   type LucideIcon,
 } from "lucide-react";
@@ -15,11 +16,12 @@ export type NavItem = {
   icon: LucideIcon;
 };
 
-/** The six working sections, in the order they appear in the sidebar. */
+/** The working sections, in the order they appear in the sidebar. */
 export const appNavigation: NavItem[] = [
   { title: "Dashboard", href: "/dashboard", icon: LayoutDashboard },
   { title: "Crafting", href: "/crafting-calculator", icon: Hammer },
   { title: "Refining", href: "/refining-calculator", icon: Flame },
+  { title: "Animals", href: "/animal-production", icon: PawPrint },
   { title: "Focus Optimizer", href: "/focus-optimizer", icon: Target },
   { title: "Specializations", href: "/specializations", icon: Sparkles },
   { title: "Market Prices", href: "/market-prices", icon: Coins },

@@ -11,16 +11,18 @@ import type { SpecializationKind, UiNode } from "./types";
  * the Destiny Board makes them its children. Refining is one level: Ore, Fiber, Hide, Wood, Stone.
  */
 export const CRAFTING_SPEC_TREE: CategoryNode[] = [
-  ...EQUIPMENT_TREE,
+  // Food, potions and mounts are in the calculator tree, but their masteries live under Consumables.
+  ...EQUIPMENT_TREE.filter((n) => !["food", "potions", "mounts"].includes(n.id)),
   {
     id: "consumables",
     label: "Consumables",
     sample: "POTION_HEAL",
     children: [
       { id: "consumables/potions", label: "Potions", sample: "POTION_HEAL" },
-      { id: "consumables/food", label: "Food", sample: "MEAL_SOUP" },
+      { id: "consumables/food", label: "Food", sample: "T3_MEAL_SOUP" },
     ],
   },
+  { id: "animals", label: "Animal Breeding", sample: "T3_FARM_HORSE_BABY" },
 ];
 
 const RESOURCE_SAMPLE: Record<string, string> = { ore: "ORE", fiber: "FIBER", hide: "HIDE", wood: "WOOD", stone: "ROCK" };
@@ -84,6 +86,7 @@ export const MASTERY_CATEGORY: Record<string, string> = {
 
   FARM_ALCHEMIST: "consumables/potions",
   FARM_COOK: "consumables/food",
+  FARM_ANIMALS: "animals",
 };
 
 /** Leaf category of a node, or null when it is not in the tree. */

@@ -252,6 +252,10 @@ export function StationFeeBody({ result, rate, note }: { result: CraftingResult;
     <div>
         {station.total === null ? (
           <p className="text-sm text-muted-foreground">Not available for this recipe.</p>
+        ) : station.feeNotIncluded ? (
+          <p className="text-sm text-muted-foreground">
+            Not included. The game data has no item value for one of the ingredients, so the fee cannot be worked out. It counts as 0 because the fee rate is 0.
+          </p>
         ) : (
           <dl className="divide-y divide-border">
             <Line label="Item value" value={formatSilver(station.itemValue!)} />

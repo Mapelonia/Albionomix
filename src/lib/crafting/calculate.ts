@@ -171,6 +171,8 @@ export type CraftingResult = {
   station: {
     /** Item value of one crafted item, or null when an ingredient has no value in the game data. */
     itemValue: number | null;
+    /** True when the item value is unknown and the fee rate is 0, so the fee counts as 0 without being worked out. */
+    feeNotIncluded: boolean;
     nutritionPerItem: number | null;
     feePerCraft: number | null;
     total: number | null;
@@ -252,7 +254,9 @@ export function calculateCrafting(input: CraftingInput): CraftingResult {
   }
   if (itemValue !== null) itemValue /= out;
   const nutritionPerItem = itemValue === null ? null : itemValue * NUTRITION_PER_ITEM_VALUE;
-  const feePerCraft = nutritionPerItem === null ? null : (nutritionPerItem * out * input.stationFeeRate) / 100;
+  // With a fee rate of 0 the fee is 0 whatever the item value is, so the profit stays available.
+  const feeNotIncluded = itemValue === null && input.stationFeeRate === 0;
+  const feePerCraft = nutritionPerItem === null ? (feeNotIncluded ? 0 : null) : (nutritionPerItem * out * input.stationFeeRate) / 100;
   const stationTotal = feePerCraft === null ? null : feePerCraft * crafts;
 
   const result: CraftingResult = {
@@ -277,7 +281,7 @@ export function calculateCrafting(input: CraftingInput): CraftingResult {
       totalFocusForAll: perCraft === null ? null : perCraft * crafts,
       limitedByFocus: input.useFocus && perCraft !== null && craftsWithFocus < crafts,
     },
-    station: { itemValue, nutritionPerItem, feePerCraft, total: stationTotal },
+    station: { itemValue, nutritionPerItem, feePerCraft, total: stationTotal, feeNotIncluded },
     profit: null,
     missingPrices: missing,
     unavailable: stationTotal === null ? "no_item_value" : null,

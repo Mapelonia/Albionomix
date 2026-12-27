@@ -15,6 +15,7 @@
     "data:items": "node scripts/generate-items.mjs",
     "data:recipes": "node scripts/generate-recipes.mjs",
     "data:refining": "node scripts/generate-refining.mjs",
+    "data:production": "node scripts/generate-production.mjs",
     "dev:db": "tsx scripts/dev-db.mts",
     "test": "vitest run",
     "test:watch": "vitest",

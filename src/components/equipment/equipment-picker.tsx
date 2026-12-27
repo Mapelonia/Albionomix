@@ -10,7 +10,7 @@ import { ItemIcon } from "@/components/specializations/item-icon";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { categoryLabel, searchEquipment } from "@/lib/crafting/equipment-search";
-import { EQUIPMENT_TREE, isWithin, nodeById, pathTo } from "@/lib/crafting/equipment-tree";
+import { EQUIPMENT_TREE, isWithin, nodeById, pathTo, sampleImageId } from "@/lib/crafting/equipment-tree";
 import { equipmentItemId, optionName, resolveSelection } from "@/lib/crafting/selection";
 import type { ItemOption } from "@/lib/crafting/types";
 
@@ -168,7 +168,7 @@ export function EquipmentPicker({
                 <CategoryCard
                   key={c.id}
                   label={c.label}
-                  sample={`T4_${c.sample}`}
+                  sample={sampleImageId(c.sample)}
                   count={counts.get(c.id) ?? 0}
                   containsSelected={Boolean(selected && isWithin(selected.cat, c.id))}
                   onOpen={() => setPath(c.id)}

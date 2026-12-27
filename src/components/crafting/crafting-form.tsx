@@ -193,7 +193,7 @@ export function CraftingForm({
             <AdvancedFields
               formId={FORM_ID}
               idPrefix="cc"
-              stationFeeLabel="Crafting station fee"
+              stationFeeLabel={option?.group === "food" ? "Cooking station fee" : option?.group === "potions" ? "Alchemy station fee" : "Crafting station fee"}
               initial={initial}
               account={account}
               sellCity={sellCity}

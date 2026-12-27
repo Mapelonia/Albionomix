@@ -4,6 +4,7 @@ import { DashboardData } from "@/components/dashboard/dashboard-data";
 import { DashboardDataSkeleton } from "@/components/dashboard/dashboard-skeleton";
 import { QuickActions } from "@/components/dashboard/quick-actions";
 import { DashboardViewFilters } from "@/components/dashboard/view-filters";
+import { NewSpecsNotice } from "@/components/specializations/new-specs-notice";
 import { PageHeader } from "@/components/shared/page-header";
 import { ALBION_SERVERS } from "@/config/albion";
 import { requireUser } from "@/lib/auth/session";
@@ -34,6 +35,7 @@ export default async function DashboardPage({
         title={firstName ? `Welcome back, ${firstName}` : "Welcome back"}
         description={`${serverLabel} server · crafting in ${prefs.craftingCity} · refining in ${prefs.refiningCity}. Where your Focus earns the most, and how fresh your market data is.`}
       />
+      <NewSpecsNotice userId={user.id} />
       <QuickActions />
       <DashboardViewFilters view={view} />
       <Suspense key={JSON.stringify(view)} fallback={<DashboardDataSkeleton />}>

@@ -8,6 +8,7 @@ import { nodesOfKind } from "@/lib/albion/specializations/catalog";
 import type { SpecializationKind } from "@/lib/albion/specializations/types";
 import { formDataToObject } from "@/lib/validation/forms";
 import { levelFieldName, specializationSchema, validateLevelChanges } from "@/lib/validation/specializations";
+import { acknowledgeNewSpecializations } from "@/server/queries/onboarding";
 import { saveSpecializationLevels } from "@/server/queries/specializations";
 
 async function save(kind: SpecializationKind, formData: FormData): Promise<ActionState> {
@@ -29,6 +30,7 @@ async function save(kind: SpecializationKind, formData: FormData): Promise<Actio
 
   try {
     await saveSpecializationLevels(user.id, kind, levels);
+    if (kind === "crafting") await acknowledgeNewSpecializations(user.id);
   } catch (error) {
     logError("specializations.save", error);
     return errorState("Could not save your specializations. Please try again.");
@@ -61,6 +63,7 @@ export async function saveSpecializationChangesAction(
   if (!checked.ok) return { ok: false, message: checked.message, saved: {}, errors: checked.errors };
   try {
     await saveSpecializationLevels(user.id, kind, checked.levels);
+    if (kind === "crafting") await acknowledgeNewSpecializations(user.id);
   } catch (error) {
     logError("specializations.save", error);
     return { ok: false, message: "Could not save your specializations. Please try again.", saved: {}, errors: {} };
@@ -77,4 +80,17 @@ export async function saveCraftingSpecializationsAction(_prev: ActionState, form
 
 export async function saveRefiningSpecializationsAction(_prev: ActionState, formData: FormData) {
   return save("refining", formData);
+}
+
+/** Hides the "new specializations" notice without changing any level. */
+export async function dismissSpecsNoticeAction(): Promise<{ ok: boolean }> {
+  const user = await requireUser();
+  try {
+    await acknowledgeNewSpecializations(user.id);
+  } catch (error) {
+    logError("specializations.dismiss", error);
+    return { ok: false };
+  }
+  for (const path of ["/dashboard", "/specializations"]) revalidatePath(path);
+  return { ok: true };
 }

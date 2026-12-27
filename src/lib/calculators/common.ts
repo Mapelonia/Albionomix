@@ -3,11 +3,12 @@ import { LIMITS } from "@/config/albion";
 import { PRICING_MODES, type PricingMode } from "@/lib/market/pricing";
 
 /** Shared by the crafting and refining calculators. Client-safe. */
-export type CalculatorKind = "crafting" | "refining";
+export type CalculatorKind = "crafting" | "refining" | "animals";
 
 export const CALCULATOR_PATHS: Record<CalculatorKind, string> = {
   crafting: "/crafting-calculator",
   refining: "/refining-calculator",
+  animals: "/animal-production",
 };
 
 /**
@@ -26,6 +27,7 @@ export type AccountOverrides = {
 export const REMEMBERED_KEYS: Record<CalculatorKind, readonly string[]> = {
   crafting: ["item", "tier", "ench", "quality", "qty", "craftCity", "sellCity", "focus", "sale", "basis", "pm"],
   refining: ["line", "tier", "ench", "qty", "refineCity", "sellCity", "focus", "sale", "basis", "pm"],
+  animals: ["act", "animal", "tier", "qty", "loc", "sellCity", "feed", "cycles", "focus", "off", "yb", "sale", "basis", "pm"],
 };
 
 /** The remembered subset of form values, as short strings. Blank values are dropped. */

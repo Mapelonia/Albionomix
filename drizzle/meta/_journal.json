@@ -57,6 +57,13 @@
       "when": 1798322593947,
       "tag": "0007_user_onboarding",
       "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1798369194216,
+      "tag": "0008_specs_version_and_animals",
+      "breakpoints": true
     }
   ]
 }

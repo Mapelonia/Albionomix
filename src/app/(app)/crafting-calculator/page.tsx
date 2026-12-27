@@ -83,7 +83,7 @@ export default async function CraftingCalculatorPage({
     <>
       <PageHeader
         title="Crafting Calculator"
-        description="Estimate the profit and Focus efficiency of crafting equipment. Recipes, Focus values and bonuses come from the Albion Online game data."
+        description="Estimate the profit and Focus efficiency of crafting equipment, food, potions and mounts. Recipes, Focus values and bonuses come from the Albion Online game data."
       />
       <CraftingForm
         key={JSON.stringify(params)}

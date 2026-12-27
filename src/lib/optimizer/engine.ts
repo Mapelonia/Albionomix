@@ -7,8 +7,10 @@ import {
   craftingCities,
   getRecipeFamily,
   getTierRecipe,
-  ingredientId,
+  marketIngredientId,
   recipeFamilies,
+  recipeIngredients,
+  stationFeeKnown,
   ingredientValue,
   type FocusNodeBonus,
 } from "@/lib/albion/recipes";
@@ -114,8 +116,8 @@ export function findOpportunities(data: OptimizerData, settings: OptimizerSettin
     const cityCount = citiesFor(settings.preferredCraftCity, craftingCities).length;
     for (const fam of Object.values(recipeFamilies)) {
       for (const [t, r] of Object.entries(fam.tiers)) {
-        if (r.v === 0 && Number(t) >= MIN_TIER && (filters.tier === null || Number(t) === filters.tier)) {
-          excluded.unsupported += r.f.length * cityCount;
+        if ((r.v === 0 || (r.nv ?? []).length > 0) && Number(t) >= MIN_TIER && (filters.tier === null || Number(t) === filters.tier)) {
+          excluded.unsupported += (r.v === 0 ? r.f.length : (r.nv ?? []).length) * cityCount;
         }
       }
     }
@@ -140,6 +142,7 @@ export function findOpportunities(data: OptimizerData, settings: OptimizerSettin
           if (!recipe) continue;
           for (let enchant = 0; enchant <= maxEnchant; enchant++) {
             if (filters.enchant !== null && enchant !== filters.enchant) continue;
+            if (!stationFeeKnown(recipe, enchant)) continue;
             yield {
               cities,
               c: {
@@ -149,11 +152,11 @@ export function findOpportunities(data: OptimizerData, settings: OptimizerSettin
                 category: CRAFTING_GROUPS.find((g) => g.key === option.group)?.label ?? option.group,
                 tier,
                 enchant,
-                ingredients: recipe.i.map((ing) => ({
-                  id: ingredientId(ing, enchant),
+                ingredients: recipeIngredients(recipe, enchant).map((ing) => ({
+                  id: marketIngredientId(ing, enchant),
                   n: ing.n,
                   returnable: ing.r === 1,
-                  itemValue: recipe.v === 0 ? null : (ingredientValue(ing, enchant) ?? null),
+                  itemValue: ingredientValue(ing, enchant) ?? null,
                 })),
                 outputPerCraft: recipe.out ?? 1,
                 baseFocus: recipe.f[enchant] ?? null,

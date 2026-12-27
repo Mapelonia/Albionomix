@@ -255,6 +255,11 @@ export const userOnboarding = pgTable("user_onboarding", {
     .primaryKey()
     .references(() => users.id, { onDelete: "cascade" }),
   completedAt: timestamp({ withTimezone: true }).notNull().defaultNow(),
+  /**
+   * Version of the specialization list the user has seen. Existing users stay at 1 and get a notice about
+   * new specializations. Completing onboarding or saving specializations sets the current version.
+   */
+  specsVersion: integer().notNull().default(1),
 });
 
 /**
@@ -271,7 +276,7 @@ export const calculatorSelections = pgTable(
     params: jsonb().$type<Record<string, string>>().notNull(),
     updatedAt: updatedAt(),
   },
-  (t) => [primaryKey({ columns: [t.userId, t.kind] }), check("calculator_selections_kind", sql`${t.kind} in ('crafting', 'refining')`)],
+  (t) => [primaryKey({ columns: [t.userId, t.kind] }), check("calculator_selections_kind", sql`${t.kind} in ('crafting', 'refining', 'animals')`)],
 );
 export const rateLimits = pgTable("rate_limits", {
   key: text().primaryKey(),

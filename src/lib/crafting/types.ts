@@ -10,6 +10,9 @@ export const CRAFTING_GROUPS = [
   { key: "bags", label: "Bags" },
   { key: "capes", label: "Capes" },
   { key: "gathering", label: "Gathering equipment and tools" },
+  { key: "food", label: "Food" },
+  { key: "potions", label: "Potions" },
+  { key: "mounts", label: "Mounts" },
 ] as const;
 
 export type CraftingGroupKey = (typeof CRAFTING_GROUPS)[number]["key"];

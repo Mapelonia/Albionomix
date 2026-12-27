@@ -94,6 +94,11 @@ export function CalculatorResults(p: CalculatorResultsProps) {
           An ingredient of this recipe has no item value in the game data, so the station fee, and with it the profit, cannot be calculated.
         </InlineMessage>
       )}
+      {result.station.feeNotIncluded && (
+        <InlineMessage tone="warning" title="Station fee not included">
+          The game data has no item value for one of the ingredients, so the station fee cannot be worked out. It is counted as 0 because the station fee rate is 0. With a fee rate above 0 this recipe has no result.
+        </InlineMessage>
+      )}
       {p.focusRequested && !focus.available && (
         <InlineMessage tone="warning" title="No Focus calculation for this recipe">
           The game data lists no Focus cost for it, so Focus changes nothing here. The results are the same as without Focus.

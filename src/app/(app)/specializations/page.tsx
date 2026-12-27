@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { PageHeader } from "@/components/shared/page-header";
+import { NewSpecsNotice } from "@/components/specializations/new-specs-notice";
 import { SpecializationsView } from "@/components/specializations/specializations-view";
 import { catalogSource, nodesOfKind, toUiNode } from "@/lib/albion/specializations/catalog";
 import { requireUser } from "@/lib/auth/session";
@@ -20,6 +21,7 @@ export default async function SpecializationsPage() {
         title="Specialization Manager"
         description="Enter the levels shown on your in-game Destiny Board. Node ids, maximum levels and bonuses come from the Albion Online game data."
       />
+      <NewSpecsNotice userId={user.id} link={false} />
       <SpecializationsView
         crafting={{ nodes: nodesOfKind("crafting").map(toUiNode), saved: crafting }}
         refining={{ nodes: nodesOfKind("refining").map(toUiNode), saved: refining }}

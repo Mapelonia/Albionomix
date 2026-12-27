@@ -8,7 +8,8 @@ export type CraftingGroup =
   | "capes"
   | "gathering"
   | "tools"
-  | "other";
+  | "other"
+  | "animals";
 
 export type RefiningGroup = "ore" | "fiber" | "hide" | "wood" | "stone";
 

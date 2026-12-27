@@ -20,7 +20,8 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const RAW = "https://raw.githubusercontent.com/ao-data/ao-bin-dumps/master";
-const OUT = join(dirname(fileURLToPath(import.meta.url)), "..", "src", "data", "albion-specializations.json");
+const outArg = process.argv.indexOf("--out");
+const OUT = outArg >= 0 ? process.argv[outArg + 1] : join(dirname(fileURLToPath(import.meta.url)), "..", "src", "data", "albion-specializations.json");
 
 const arr = (x) => (x == null ? [] : Array.isArray(x) ? x : [x]);
 
@@ -47,6 +48,9 @@ const GROUPS = {
   gathering: ["PICK", "AXE", "SICKLE", "KNIFE", "HAMMER", "FISHINGROD"].map((t) => `CRAFT_TOOL_${t}`),
   tools: ["CRAFT_TOOL_SIEGEHAMMER", "CRAFT_TOOL_TRACKING"],
   other: ["FARM_ALCHEMIST", "FARM_COOK"],
+  // Animal breeding. Their bonus is a farming Focus reduction, which the calculators do not model,
+  // so these nodes carry no Focus bonuses. They are listed so players can record their level.
+  animals: ["FARM_ANIMALS"],
 };
 const REFINE_RESOURCES = { ORE: "ore", FIBER: "fiber", HIDE: "hide", WOOD: "wood", ROCK: "stone" };
 
@@ -179,7 +183,9 @@ for (const t of a.templateachievement) {
     group = resource;
   } else if (tpl === "FARM_BASE" || tpl === "FARM_SPEC") {
     const bonuses = arr(t.baserewards?.bonus);
-    if (!bonuses.some((b) => b["@type"] === "craftingfocuscostreduction")) continue; // animals use farming focus
+    const isAnimal = /^FARM_ANIMALS/.test(id);
+    // Crop and herb nodes have no calculator, so they stay out. Animal nodes are kept (see GROUPS).
+    if (!isAnimal && !bonuses.some((b) => b["@type"] === "craftingfocuscostreduction")) continue;
     kind = "crafting";
     role = tpl === "FARM_BASE" ? "mastery" : "specialization";
     parent = nodesById[parentId];

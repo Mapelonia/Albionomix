@@ -12,7 +12,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Input } from "@/components/ui/input";
 import { SPEC_ROOT_LABEL, SPEC_TREES, leafOfNode } from "@/lib/albion/specializations/tree";
 import type { UiNode } from "@/lib/albion/specializations/types";
-import { isWithin, pathTo, type CategoryNode } from "@/lib/crafting/equipment-tree";
+import { isWithin, pathTo, sampleImageId, type CategoryNode } from "@/lib/crafting/equipment-tree";
 import { cn } from "@/lib/utils";
 
 type Filter = "all" | "levelled" | "unsaved";
@@ -214,7 +214,7 @@ export function SpecializationEditor({
                     <CategoryCard
                       key={c.id}
                       label={c.label}
-                      sample={`T4_${c.sample}`}
+                      sample={sampleImageId(c.sample)}
                       count={total}
                       countLabel={`${levelled} of ${total} levelled`}
                       containsSelected={false}
